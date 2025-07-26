@@ -18,6 +18,7 @@ import React from "react";
 
 const navLinks = [
   { href: "/", label: "Home" },
+  { href: "/about", label: "About Us" },
   {
     label: "Services",
     isDropdown: true,
@@ -26,7 +27,6 @@ const navLinks = [
       { href: "/services/4-phase-project-model", label: "4-Phase Project Model" },
     ],
   },
-  { href: "/about", label: "About Us" },
   { href: "/faq", label: "FAQ" },
   { href: "/blog", label: "Blog" },
   { href: "/contact", label: "Contact" },
