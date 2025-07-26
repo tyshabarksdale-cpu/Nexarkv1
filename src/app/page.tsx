@@ -1,10 +1,9 @@
 
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
-import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar";
 import Image from "next/image";
 import Link from "next/link";
-import { ArrowRight, Bot, ClipboardCheck, Lightbulb, Users, Newspaper } from "lucide-react";
+import { ArrowRight, ClipboardCheck, Lightbulb } from "lucide-react";
 
 const services = [
   {
@@ -18,33 +17,6 @@ const services = [
     title: "4-Phase Project Model",
     description: "Our structured approach ensures successful AI implementation from discovery to deployment and beyond.",
     link: "/services/4-phase-project-model",
-  },
-];
-
-const testimonials = [
-  {
-    name: "John Doe",
-    title: "CEO, Innovate Inc.",
-    avatar: "JD",
-    image: "https://placehold.co/100x100.png",
-    dataAiHint: "man portrait",
-    text: "Nexark's AI assessment was a game-changer. We now have a clear roadmap for implementing AI that aligns perfectly with our business goals. Their team is knowledgeable, professional, and truly a partner in innovation.",
-  },
-  {
-    name: "Jane Smith",
-    title: "CTO, Tech Solutions",
-    avatar: "JS",
-    image: "https://placehold.co/100x100.png",
-    dataAiHint: "woman portrait",
-    text: "The 4-phase model Nexark employs is brilliant. It demystified the AI integration process and ensured we were involved and informed at every stage. The results have exceeded our expectations.",
-  },
-  {
-    name: "Samuel Lee",
-    title: "COO, Future Logistics",
-    avatar: "SL",
-    image: "https://placehold.co/100x100.png",
-    dataAiHint: "man portrait",
-    text: "We were hesitant about AI, but Nexark made it accessible and practical. Their insights have already led to significant operational efficiencies. I can't recommend them enough.",
   },
 ];
 
@@ -112,37 +84,7 @@ export default function Home() {
           </div>
         </section>
 
-        <section className="bg-background py-20 md:py-28">
-          <div className="container mx-auto px-4">
-            <div className="text-center mb-12">
-              <h2 className="font-headline text-3xl md:text-4xl font-bold">What Our Clients Say</h2>
-              <p className="text-lg text-muted-foreground mt-2">
-                We're proud to have partnered with innovative businesses.
-              </p>
-            </div>
-            <div className="grid md:grid-cols-3 gap-8">
-              {testimonials.map((testimonial) => (
-                <Card key={testimonial.name} className="flex flex-col bg-card">
-                  <CardContent className="pt-6 flex-grow">
-                    <p className="text-muted-foreground italic">"{testimonial.text}"</p>
-                  </CardContent>
-                  <CardHeader className="flex-row items-center gap-4 pt-4">
-                    <Avatar>
-                      <AvatarImage src={testimonial.image} alt={testimonial.name} data-ai-hint={testimonial.dataAiHint} />
-                      <AvatarFallback>{testimonial.avatar}</AvatarFallback>
-                    </Avatar>
-                    <div>
-                      <CardTitle className="text-base font-bold">{testimonial.name}</CardTitle>
-                      <p className="text-sm text-muted-foreground">{testimonial.title}</p>
-                    </div>
-                  </CardHeader>
-                </Card>
-              ))}
-            </div>
-          </div>
-        </section>
-
-        <section className="py-20 md:py-28 bg-card">
+        <section className="py-20 md:py-28 bg-background">
           <div className="container mx-auto px-4 text-center">
             <h2 className="font-headline text-3xl md:text-4xl font-bold">Ready to Unlock Your AI Potential?</h2>
             <p className="text-lg text-muted-foreground mt-4 max-w-2xl mx-auto">
