@@ -3,7 +3,7 @@ import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar";
 import Image from "next/image";
 import Link from "next/link";
-import { ArrowRight, Bot, ClipboardCheck, Lightbulb, Users } from "lucide-react";
+import { ArrowRight, Bot, ClipboardCheck, Lightbulb, Users, Newspaper } from "lucide-react";
 
 const services = [
   {
@@ -45,6 +45,33 @@ const testimonials = [
     dataAiHint: "man portrait",
     text: "We were hesitant about AI, but Nexark made it accessible and practical. Their insights have already led to significant operational efficiencies. I can't recommend them enough.",
   },
+];
+
+const blogPosts = [
+  {
+    slug: 'ai-in-2024',
+    title: 'The Top 5 AI Trends to Watch in 2024',
+    excerpt: 'Artificial intelligence is evolving at an unprecedented pace. From generative AI to advancements in machine learning, here are the top trends that will shape industries this year.',
+    image: 'https://placehold.co/600x400.png',
+    dataAiHint: 'abstract technology',
+    date: 'July 26, 2024'
+  },
+  {
+    slug: 'demystifying-llms',
+    title: 'Demystifying Large Language Models (LLMs)',
+    excerpt: 'What are Large Language Models and how do they work? This post breaks down the core concepts behind the technology powering tools like ChatGPT.',
+    image: 'https://placehold.co/600x400.png',
+    dataAiHint: 'network brain',
+    date: 'July 22, 2024'
+  },
+    {
+    slug: 'ai-for-smbs',
+    title: 'How Small Businesses Can Leverage AI for Growth',
+    excerpt: 'You don\'t need to be a tech giant to benefit from AI. Discover practical ways small and medium-sized businesses can use artificial intelligence to boost their bottom line.',
+    image: 'https://placehold.co/600x400.png',
+    dataAiHint: 'small business',
+    date: 'July 18, 2024'
+  }
 ];
 
 
@@ -136,6 +163,47 @@ export default function Home() {
                       <p className="text-sm text-muted-foreground">{testimonial.title}</p>
                     </div>
                   </CardHeader>
+                </Card>
+              ))}
+            </div>
+          </div>
+        </section>
+        
+        <section id="blog" className="py-20 md:py-28">
+          <div className="container mx-auto px-4">
+            <div className="text-center mb-12">
+              <h2 className="font-headline text-3xl md:text-4xl font-bold">From the Blog</h2>
+              <p className="text-lg text-muted-foreground mt-2 max-w-2xl mx-auto">
+                Explore the latest insights and trends in the world of Artificial Intelligence.
+              </p>
+            </div>
+            <div className="grid md:grid-cols-3 gap-8">
+              {blogPosts.map((post) => (
+                <Card key={post.slug} className="flex flex-col overflow-hidden hover:shadow-lg transition-shadow duration-300">
+                  <Link href={`/blog/${post.slug}`}>
+                    <Image
+                      src={post.image}
+                      alt={post.title}
+                      width={600}
+                      height={400}
+                      data-ai-hint={post.dataAiHint}
+                      className="w-full object-cover"
+                    />
+                  </Link>
+                  <div className="p-6 flex flex-col flex-grow">
+                    <CardTitle className="font-headline text-xl mb-2"><Link href={`/blog/${post.slug}`}>{post.title}</Link></CardTitle>
+                    <p className="text-sm text-muted-foreground mb-4">{post.date}</p>
+                    <CardContent className="p-0 flex-grow">
+                      <p className="text-muted-foreground">{post.excerpt}</p>
+                    </CardContent>
+                    <div className="mt-4">
+                      <Button variant="link" asChild className="text-primary p-0">
+                        <Link href={`/blog/${post.slug}`}>
+                          Read More <ArrowRight className="ml-2 h-4 w-4" />
+                        </Link>
+                      </Button>
+                    </div>
+                  </div>
                 </Card>
               ))}
             </div>
