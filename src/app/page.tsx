@@ -54,7 +54,7 @@ export default function Home() {
         <section className="bg-white dark:bg-gray-900/20 py-20 md:py-32">
           <div className="container mx-auto px-4 grid md:grid-cols-2 gap-12 items-center">
             <div className="space-y-6">
-              <h1 className="font-headline text-4xl md:text-6xl font-bold text-gray-900 dark:text-white">
+              <h1 className="font-headline text-4xl md:text-6xl font-bold text-gray-900 dark:text-white animate-fade-in">
                 Navigate Your AI Journey with Confidence
               </h1>
               <p className="text-lg text-gray-600 dark:text-gray-300">
