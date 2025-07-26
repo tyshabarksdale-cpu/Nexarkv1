@@ -27,7 +27,7 @@ export function Chatbot() {
       setMessages([
         {
           role: "bot",
-          content: "Hello! I'm the Nexark AI assistant. How can I help you today? You can ask about our services or book a consultation.",
+          content: "Hello! I'm the Nexark AI assistant. How can I help you today? You can ask about our services or book a discovery call.",
         },
       ]);
     }

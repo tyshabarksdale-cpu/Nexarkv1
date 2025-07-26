@@ -10,7 +10,7 @@ export default function ContactPage() {
           <div className="text-center">
             <h1 className="text-4xl md:text-5xl font-bold font-headline">Get in Touch</h1>
             <p className="mt-4 text-lg text-muted-foreground max-w-2xl mx-auto">
-              We're here to answer your questions and help you start your AI journey. Reach out to us for a no-obligation consultation.
+              We're here to answer your questions and help you start your AI journey. Reach out to us for a no-obligation discovery call.
             </p>
           </div>
         </div>
@@ -44,7 +44,7 @@ export default function ContactPage() {
               <div>
                   <h3 className="text-2xl font-bold font-headline mb-4">Book a Meeting</h3>
                   <p className="text-muted-foreground mb-4">
-                      The fastest way to get started is to book a free consultation directly on our calendar.
+                      The fastest way to get started is to book a free discovery call directly on our calendar.
                   </p>
                   <a href="https://calendly.com/your-link" target="_blank" rel="noopener noreferrer" className="inline-block px-8 py-3 bg-accent text-accent-foreground font-semibold rounded-lg hover:bg-accent/90 transition-colors">
                       Book on Calendly

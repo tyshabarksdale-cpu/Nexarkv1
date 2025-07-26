@@ -63,7 +63,7 @@ export default function Home() {
               </p>
               <div className="flex flex-col sm:flex-row gap-4">
                 <Button asChild size="lg" className="bg-primary hover:bg-primary/90 text-primary-foreground">
-                  <Link href="/contact">Book a Consultation</Link>
+                  <Link href="/contact">Book a Discovery Call</Link>
                 </Button>
                 <Button asChild size="lg" variant="outline">
                   <Link href="#services">Learn More</Link>
@@ -146,7 +146,7 @@ export default function Home() {
           <div className="container mx-auto px-4 text-center">
             <h2 className="font-headline text-3xl md:text-4xl font-bold">Ready to Unlock Your AI Potential?</h2>
             <p className="text-lg text-muted-foreground mt-4 max-w-2xl mx-auto">
-              Let's discuss how Nexark can help you achieve your business objectives. Schedule a complimentary consultation with our experts today.
+              Let's discuss how Nexark can help you achieve your business objectives. Schedule a complimentary discovery call with our experts today.
             </p>
             <div className="mt-8">
               <Button asChild size="lg" className="bg-accent hover:bg-accent/90 text-accent-foreground">

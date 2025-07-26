@@ -108,7 +108,7 @@ export default function AIOpportunityAssessmentPage() {
                     Our assessment is the first step towards transforming your business with AI. Let's build your future, together.
                 </p>
                 <Button asChild size="lg" className="w-full bg-accent hover:bg-accent/90 text-accent-foreground">
-                    <Link href="/contact">Book a Free Consultation</Link>
+                    <Link href="/contact">Book a Free Discovery Call</Link>
                 </Button>
             </div>
           </div>
