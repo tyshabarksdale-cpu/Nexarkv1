@@ -1,3 +1,4 @@
+
 import { ContactForm } from "@/components/contact-form";
 import { Mail, Phone, MapPin } from "lucide-react";
 import Image from "next/image";
@@ -5,7 +6,7 @@ import Image from "next/image";
 export default function ContactPage() {
   return (
     <>
-      <section className="py-20 md:py-28 bg-white dark:bg-gray-900/20">
+      <section className="py-20 md:py-28 bg-background">
         <div className="container mx-auto px-4">
           <div className="text-center">
             <h1 className="text-4xl md:text-5xl font-bold font-headline">Get in Touch</h1>
@@ -16,10 +17,10 @@ export default function ContactPage() {
         </div>
       </section>
 
-      <section className="py-20 md:py-28">
+      <section className="py-20 md:py-28 bg-card">
         <div className="container mx-auto px-4">
           <div className="grid md:grid-cols-2 gap-16 items-start">
-            <div className="bg-card p-8 rounded-lg shadow-lg">
+            <div className="bg-background p-8 rounded-lg shadow-lg">
                 <h2 className="text-3xl font-bold font-headline mb-6">Contact Us</h2>
                 <ContactForm />
             </div>

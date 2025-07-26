@@ -26,7 +26,7 @@ const coreValues = [
 export default function AboutPage() {
   return (
     <>
-      <section className="bg-white dark:bg-gray-900/20 py-20 md:py-28">
+      <section className="bg-background py-20 md:py-28">
         <div className="container mx-auto px-4 text-center">
           <h1 className="font-headline text-4xl md:text-5xl font-bold">About Nexark</h1>
           <p className="mt-4 text-lg text-muted-foreground max-w-3xl mx-auto">
@@ -35,7 +35,7 @@ export default function AboutPage() {
         </div>
       </section>
 
-      <section className="py-20 md:py-28">
+      <section className="bg-card py-20 md:py-28">
         <div className="container mx-auto px-4 grid md:grid-cols-2 gap-16 items-center">
             <div>
                 <Image 
@@ -62,7 +62,7 @@ export default function AboutPage() {
         </div>
       </section>
 
-      <section className="bg-white dark:bg-gray-900/20 py-20 md:py-28">
+      <section className="bg-background py-20 md:py-28">
         <div className="container mx-auto px-4">
           <div className="text-center mb-16">
             <h2 className="font-headline text-3xl md:text-4xl font-bold">Our Core Values</h2>
@@ -72,7 +72,7 @@ export default function AboutPage() {
           </div>
           <div className="grid md:grid-cols-3 gap-8">
             {coreValues.map((value) => (
-              <Card key={value.title} className="text-center p-6">
+              <Card key={value.title} className="text-center p-6 bg-card">
                 <div className="flex justify-center mb-4">{value.icon}</div>
                 <h3 className="font-headline text-xl font-bold mb-2">{value.title}</h3>
                 <p className="text-muted-foreground">{value.description}</p>

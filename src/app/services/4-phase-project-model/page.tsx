@@ -1,3 +1,4 @@
+
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Search, Bot, Rocket, ShieldCheck } from "lucide-react";
@@ -34,7 +35,7 @@ const phases = [
 export default function FourPhaseModelPage() {
   return (
     <>
-      <section className="bg-white dark:bg-gray-900/20 py-20 md:py-28">
+      <section className="bg-background py-20 md:py-28">
         <div className="container mx-auto px-4 grid md:grid-cols-2 gap-12 items-center">
           <div>
             <Image
@@ -60,7 +61,7 @@ export default function FourPhaseModelPage() {
         </div>
       </section>
 
-      <section className="py-20 md:py-28">
+      <section className="py-20 md:py-28 bg-card">
         <div className="container mx-auto px-4">
           <div className="text-center mb-16">
             <h2 className="font-headline text-3xl md:text-4xl font-bold">A Proven Path to AI Success</h2>
@@ -73,10 +74,10 @@ export default function FourPhaseModelPage() {
             <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-8">
               {phases.map((phase) => (
                 <div key={phase.phase} className="relative">
-                  <Card className="text-center h-full hover:shadow-lg transition-shadow duration-300">
+                  <Card className="text-center h-full hover:shadow-lg transition-shadow duration-300 bg-background">
                     <CardHeader>
                       <div className="flex justify-center mb-4">
-                        <div className="bg-background rounded-full p-3 border-2 border-primary">
+                        <div className="bg-card rounded-full p-3 border-2 border-primary">
                           {phase.icon}
                         </div>
                       </div>
@@ -94,7 +95,7 @@ export default function FourPhaseModelPage() {
         </div>
       </section>
 
-      <section className="bg-white dark:bg-gray-900/20 py-20 md:py-28">
+      <section className="bg-background py-20 md:py-28">
         <div className="container mx-auto px-4 text-center">
             <h2 className="font-headline text-3xl md:text-4xl font-bold">Ready to Start Your AI Project?</h2>
             <p className="text-lg text-muted-foreground mt-4 max-w-2xl mx-auto">

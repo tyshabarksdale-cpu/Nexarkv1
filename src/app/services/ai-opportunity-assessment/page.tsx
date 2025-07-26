@@ -1,3 +1,4 @@
+
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { CheckCircle, Lightbulb, BarChart, Users, Target } from "lucide-react";
@@ -38,7 +39,7 @@ const deliverables = [
 export default function AIOpportunityAssessmentPage() {
   return (
     <>
-      <section className="bg-white dark:bg-gray-900/20 py-20 md:py-28">
+      <section className="bg-background py-20 md:py-28">
         <div className="container mx-auto px-4 grid md:grid-cols-2 gap-12 items-center">
           <div className="space-y-6">
             <h1 className="font-headline text-4xl md:text-5xl font-bold">
@@ -64,7 +65,7 @@ export default function AIOpportunityAssessmentPage() {
         </div>
       </section>
 
-      <section className="py-20 md:py-28">
+      <section className="py-20 md:py-28 bg-card">
         <div className="container mx-auto px-4">
           <div className="text-center mb-12">
             <h2 className="font-headline text-3xl md:text-4xl font-bold">Our Assessment Process</h2>
@@ -74,7 +75,7 @@ export default function AIOpportunityAssessmentPage() {
           </div>
           <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-8">
             {assessmentProcess.map((step, index) => (
-              <Card key={index} className="text-center hover:shadow-lg transition-shadow duration-300">
+              <Card key={index} className="text-center hover:shadow-lg transition-shadow duration-300 bg-background">
                 <CardHeader>
                   <div className="flex justify-center mb-4">{step.icon}</div>
                   <CardTitle className="font-headline text-xl">{step.title}</CardTitle>
@@ -88,7 +89,7 @@ export default function AIOpportunityAssessmentPage() {
         </div>
       </section>
 
-      <section className="bg-white dark:bg-gray-900/20 py-20 md:py-28">
+      <section className="bg-background py-20 md:py-28">
         <div className="container mx-auto px-4">
           <div className="max-w-4xl mx-auto grid md:grid-cols-2 gap-12 items-center">
             <div>
@@ -102,7 +103,7 @@ export default function AIOpportunityAssessmentPage() {
                 ))}
               </ul>
             </div>
-            <div className="bg-gray-100 dark:bg-gray-800 p-8 rounded-lg">
+            <div className="bg-card p-8 rounded-lg">
                 <h3 className="font-headline text-2xl font-bold mb-4">Ready to Find Your AI Advantage?</h3>
                 <p className="text-muted-foreground mb-6">
                     Our assessment is the first step towards transforming your business with AI. Let's build your future, together.

@@ -1,4 +1,5 @@
 
+
 import {
   Accordion,
   AccordionContent,
@@ -34,7 +35,7 @@ const faqs = [
 export default function FAQPage() {
   return (
     <>
-      <section className="bg-white dark:bg-gray-900/20 py-20 md:py-28">
+      <section className="bg-background py-20 md:py-28">
         <div className="container mx-auto px-4 text-center">
           <h1 className="font-headline text-4xl md:text-5xl font-bold">Frequently Asked Questions</h1>
           <p className="mt-4 text-lg text-muted-foreground max-w-3xl mx-auto">
@@ -43,7 +44,7 @@ export default function FAQPage() {
         </div>
       </section>
 
-      <section className="py-20 md:py-28">
+      <section className="py-20 md:py-28 bg-card">
         <div className="container mx-auto px-4 max-w-3xl">
           <Accordion type="single" collapsible className="w-full">
             {faqs.map((faq, index) => (

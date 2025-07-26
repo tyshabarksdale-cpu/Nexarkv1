@@ -1,3 +1,4 @@
+
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardTitle } from "@/components/ui/card";
 import Image from "next/image";
@@ -34,7 +35,7 @@ const blogPosts = [
 export default function BlogPage() {
   return (
     <>
-      <section className="bg-white dark:bg-gray-900/20 py-20 md:py-28">
+      <section className="bg-background py-20 md:py-28">
         <div className="container mx-auto px-4 text-center">
           <h1 className="font-headline text-4xl md:text-5xl font-bold">From the Blog</h1>
           <p className="mt-4 text-lg text-muted-foreground max-w-3xl mx-auto">
@@ -43,11 +44,11 @@ export default function BlogPage() {
         </div>
       </section>
       
-      <section className="py-20 md:py-28">
+      <section className="py-20 md:py-28 bg-card">
         <div className="container mx-auto px-4">
           <div className="grid md:grid-cols-3 gap-8">
             {blogPosts.map((post) => (
-              <Card key={post.slug} className="flex flex-col overflow-hidden hover:shadow-lg transition-shadow duration-300">
+              <Card key={post.slug} className="flex flex-col overflow-hidden hover:shadow-lg transition-shadow duration-300 bg-background">
                 <Link href={`/blog/${post.slug}`}>
                   <Image
                     src={post.image}

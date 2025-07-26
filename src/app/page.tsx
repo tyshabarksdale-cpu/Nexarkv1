@@ -1,3 +1,4 @@
+
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar";
@@ -51,7 +52,7 @@ export default function Home() {
   return (
     <div className="flex flex-col min-h-screen">
       <main className="flex-grow">
-        <section className="bg-white dark:bg-gray-900/20 py-20 md:py-32">
+        <section className="bg-background py-20 md:py-32">
           <div className="container mx-auto px-4 grid md:grid-cols-2 gap-12 items-center">
             <div className="space-y-6">
               <h1 className="font-headline text-4xl md:text-6xl font-bold text-gray-900 dark:text-white animate-fade-in">
@@ -82,7 +83,7 @@ export default function Home() {
           </div>
         </section>
 
-        <section id="services" className="py-20 md:py-28">
+        <section id="services" className="py-20 md:py-28 bg-card">
           <div className="container mx-auto px-4">
             <div className="text-center mb-12">
               <h2 className="font-headline text-3xl md:text-4xl font-bold">Our Core Services</h2>
@@ -92,7 +93,7 @@ export default function Home() {
             </div>
             <div className="grid md:grid-cols-2 gap-8 max-w-4xl mx-auto">
               {services.map((service) => (
-                <Card key={service.title} className="text-center hover:shadow-lg transition-shadow duration-300">
+                <Card key={service.title} className="text-center hover:shadow-lg transition-shadow duration-300 bg-background">
                   <CardHeader>
                     <div className="flex justify-center">{service.icon}</div>
                     <CardTitle className="font-headline text-2xl">{service.title}</CardTitle>
@@ -111,7 +112,7 @@ export default function Home() {
           </div>
         </section>
 
-        <section className="bg-white dark:bg-gray-900/20 py-20 md:py-28">
+        <section className="bg-background py-20 md:py-28">
           <div className="container mx-auto px-4">
             <div className="text-center mb-12">
               <h2 className="font-headline text-3xl md:text-4xl font-bold">What Our Clients Say</h2>
@@ -121,7 +122,7 @@ export default function Home() {
             </div>
             <div className="grid md:grid-cols-3 gap-8">
               {testimonials.map((testimonial) => (
-                <Card key={testimonial.name} className="flex flex-col">
+                <Card key={testimonial.name} className="flex flex-col bg-card">
                   <CardContent className="pt-6 flex-grow">
                     <p className="text-muted-foreground italic">"{testimonial.text}"</p>
                   </CardContent>
@@ -141,7 +142,7 @@ export default function Home() {
           </div>
         </section>
 
-        <section className="py-20 md:py-28">
+        <section className="py-20 md:py-28 bg-card">
           <div className="container mx-auto px-4 text-center">
             <h2 className="font-headline text-3xl md:text-4xl font-bold">Ready to Unlock Your AI Potential?</h2>
             <p className="text-lg text-muted-foreground mt-4 max-w-2xl mx-auto">
