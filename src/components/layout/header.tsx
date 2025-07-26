@@ -27,7 +27,6 @@ const navLinks = [
       { href: "/services/4-phase-project-model", label: "4-Phase Project Model" },
     ],
   },
-  { href: "/faq", label: "FAQ" },
   { href: "/blog", label: "Blog" },
   { href: "/contact", label: "Contact" },
 ];
