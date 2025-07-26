@@ -28,7 +28,7 @@ const navLinks = [
     ],
   },
   { href: "/blog", label: "Blog" },
-  { href: "/contact", label: "Contact" },
+  { href: "/contact", label: "Contact Us" },
 ];
 
 export function Header() {
