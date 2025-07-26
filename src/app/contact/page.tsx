@@ -47,7 +47,7 @@ export default function ContactPage() {
                       The fastest way to get started is to book a free discovery call directly on our calendar.
                   </p>
                   <a href="https://calendly.com/your-link" target="_blank" rel="noopener noreferrer" className="inline-block px-8 py-3 bg-accent text-accent-foreground font-semibold rounded-lg hover:bg-accent/90 transition-colors">
-                      Book on Calendly
+                      Book Now
                   </a>
               </div>
               <div>
