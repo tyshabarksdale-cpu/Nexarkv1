@@ -7,7 +7,7 @@ import { Chatbot } from "@/components/chatbot";
 import { cn } from "@/lib/utils";
 
 export const metadata: Metadata = {
-  title: "Nexark AI Navigator",
+  title: "Nexark",
   description: "Leverage AI to improve your business operations and achieve your goals.",
 };
 

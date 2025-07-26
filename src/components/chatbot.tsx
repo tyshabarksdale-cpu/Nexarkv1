@@ -84,7 +84,7 @@ export function Chatbot() {
         <header className="flex items-center justify-between p-4 border-b">
           <div className="flex items-center gap-2">
             <Bot className="h-6 w-6 text-primary" />
-            <h3 className="font-headline text-lg font-semibold">Nexark AI Assistant</h3>
+            <h3 className="font-headline text-lg font-semibold">Nexark Assistant</h3>
           </div>
           <Button variant="ghost" size="icon" onClick={() => setIsOpen(false)} aria-label="Close Chatbot">
             <X className="h-5 w-5" />

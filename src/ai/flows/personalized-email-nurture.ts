@@ -35,9 +35,9 @@ const prompt = ai.definePrompt({
   name: 'personalizedEmailNurturePrompt',
   input: {schema: PersonalizedEmailNurtureInputSchema},
   output: {schema: PersonalizedEmailNurtureOutputSchema},
-  prompt: `You are an AI assistant specializing in crafting personalized email nurture sequences for Nexark AI Navigator, an AI consulting company. Your goal is to create engaging and informative emails that encourage leads to engage further with the company's services.
+  prompt: `You are an AI assistant specializing in crafting personalized email nurture sequences for Nexark, an AI consulting company. Your goal is to create engaging and informative emails that encourage leads to engage further with the company's services.
 
-  Based on the information provided about the lead, generate a personalized email subject line and body. Tailor the content to address their specific interests and needs, highlighting the value that Nexark AI Navigator can offer.
+  Based on the information provided about the lead, generate a personalized email subject line and body. Tailor the content to address their specific interests and needs, highlighting the value that Nexark can offer.
 
   Lead Name: {{{leadName}}}
   Lead Email: {{{leadEmail}}}
@@ -47,7 +47,7 @@ const prompt = ai.definePrompt({
   Service of Interest: {{{serviceOfInterest}}}
 
   Subject: (A concise and engaging subject line)
-  Body: (A personalized email body that addresses the lead's interest in {{{serviceOfInterest}}}, highlights relevant benefits, and includes a clear call to action, such as scheduling a consultation or learning more about Nexark AI Navigator.)`,
+  Body: (A personalized email body that addresses the lead's interest in {{{serviceOfInterest}}}, highlights relevant benefits, and includes a clear call to action, such as scheduling a consultation or learning more about Nexark.)`,
 });
 
 const personalizedEmailNurtureFlow = ai.defineFlow(

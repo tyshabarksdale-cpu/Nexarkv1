@@ -28,7 +28,7 @@ export default function AboutPage() {
     <>
       <section className="bg-white dark:bg-gray-900/20 py-20 md:py-28">
         <div className="container mx-auto px-4 text-center">
-          <h1 className="font-headline text-4xl md:text-5xl font-bold">About Nexark AI Navigator</h1>
+          <h1 className="font-headline text-4xl md:text-5xl font-bold">About Nexark</h1>
           <p className="mt-4 text-lg text-muted-foreground max-w-3xl mx-auto">
             We are a team of passionate AI experts, strategists, and engineers dedicated to helping businesses of all sizes unlock the transformative power of artificial intelligence.
           </p>
@@ -41,7 +41,7 @@ export default function AboutPage() {
                 <Image 
                     src="https://placehold.co/600x450.png"
                     data-ai-hint="team collaboration"
-                    alt="Nexark AI team collaborating"
+                    alt="Nexark team collaborating"
                     width={600}
                     height={450}
                     className="rounded-lg shadow-xl"
