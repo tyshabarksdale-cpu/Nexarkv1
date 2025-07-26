@@ -27,8 +27,8 @@ const navLinks = [
     ],
   },
   { href: "/about", label: "About Us" },
-  { href: "/blog", label: "Blog" },
   { href: "/faq", label: "FAQ" },
+  { href: "/blog", label: "Blog" },
   { href: "/contact", label: "Contact" },
 ];
 
