@@ -1,3 +1,4 @@
+
 "use client";
 
 import Link from "next/link";
@@ -25,6 +26,7 @@ const navLinks = [
       { href: "/services/4-phase-project-model", label: "4-Phase Project Model" },
     ],
   },
+  { href: "/about", label: "About Us" },
   { href: "/contact", label: "Contact" },
 ];
 
