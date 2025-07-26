@@ -1,0 +1,69 @@
+import { ContactForm } from "@/components/contact-form";
+import { Mail, Phone, MapPin } from "lucide-react";
+import Image from "next/image";
+
+export default function ContactPage() {
+  return (
+    <>
+      <section className="py-20 md:py-28 bg-white dark:bg-gray-900/20">
+        <div className="container mx-auto px-4">
+          <div className="text-center">
+            <h1 className="text-4xl md:text-5xl font-bold font-headline">Get in Touch</h1>
+            <p className="mt-4 text-lg text-muted-foreground max-w-2xl mx-auto">
+              We're here to answer your questions and help you start your AI journey. Reach out to us for a no-obligation consultation.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section className="py-20 md:py-28">
+        <div className="container mx-auto px-4">
+          <div className="grid md:grid-cols-2 gap-16 items-start">
+            <div className="bg-card p-8 rounded-lg shadow-lg">
+                <h2 className="text-3xl font-bold font-headline mb-6">Contact Us</h2>
+                <ContactForm />
+            </div>
+            <div className="space-y-8">
+              <div>
+                  <h3 className="text-2xl font-bold font-headline mb-4">Contact Information</h3>
+                  <div className="space-y-4 text-muted-foreground">
+                      <div className="flex items-center gap-4">
+                          <Mail className="h-6 w-6 text-primary" />
+                          <span>contact@nexark.ai</span>
+                      </div>
+                      <div className="flex items-center gap-4">
+                          <Phone className="h-6 w-6 text-primary" />
+                          <span>+1 (555) 123-4567</span>
+                      </div>
+                      <div className="flex items-center gap-4">
+                          <MapPin className="h-6 w-6 text-primary" />
+                          <span>123 Innovation Drive, Tech City, 12345</span>
+                      </div>
+                  </div>
+              </div>
+              <div>
+                  <h3 className="text-2xl font-bold font-headline mb-4">Book a Meeting</h3>
+                  <p className="text-muted-foreground mb-4">
+                      The fastest way to get started is to book a free consultation directly on our calendar.
+                  </p>
+                  <a href="https://calendly.com/your-link" target="_blank" rel="noopener noreferrer" className="inline-block px-8 py-3 bg-accent text-accent-foreground font-semibold rounded-lg hover:bg-accent/90 transition-colors">
+                      Book on Calendly
+                  </a>
+              </div>
+              <div>
+                <Image
+                  src="https://placehold.co/600x400.png"
+                  data-ai-hint="office map"
+                  alt="Map to office location"
+                  width={600}
+                  height={400}
+                  className="rounded-lg"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </>
+  );
+}

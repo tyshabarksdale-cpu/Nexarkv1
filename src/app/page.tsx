@@ -1,3 +1,161 @@
+import { Button } from "@/components/ui/button";
+import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
+import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar";
+import Image from "next/image";
+import Link from "next/link";
+import { ArrowRight, Bot, ClipboardCheck, Lightbulb, Users } from "lucide-react";
+
+const services = [
+  {
+    icon: <Lightbulb className="h-8 w-8 mb-4 text-primary" />,
+    title: "AI Opportunity Assessment",
+    description: "We identify and prioritize the most valuable AI use cases to drive growth and efficiency in your business.",
+    link: "/services/ai-opportunity-assessment",
+  },
+  {
+    icon: <ClipboardCheck className="h-8 w-8 mb-4 text-primary" />,
+    title: "4-Phase Project Model",
+    description: "Our structured approach ensures successful AI implementation from discovery to deployment and beyond.",
+    link: "/services/4-phase-project-model",
+  },
+];
+
+const testimonials = [
+  {
+    name: "John Doe",
+    title: "CEO, Innovate Inc.",
+    avatar: "JD",
+    image: "https://placehold.co/100x100.png",
+    dataAiHint: "man portrait",
+    text: "Nexark's AI assessment was a game-changer. We now have a clear roadmap for implementing AI that aligns perfectly with our business goals. Their team is knowledgeable, professional, and truly a partner in innovation.",
+  },
+  {
+    name: "Jane Smith",
+    title: "CTO, Tech Solutions",
+    avatar: "JS",
+    image: "https://placehold.co/100x100.png",
+    dataAiHint: "woman portrait",
+    text: "The 4-phase model Nexark employs is brilliant. It demystified the AI integration process and ensured we were involved and informed at every stage. The results have exceeded our expectations.",
+  },
+  {
+    name: "Samuel Lee",
+    title: "COO, Future Logistics",
+    avatar: "SL",
+    image: "https://placehold.co/100x100.png",
+    dataAiHint: "man portrait",
+    text: "We were hesitant about AI, but Nexark AI Navigator made it accessible and practical. Their insights have already led to significant operational efficiencies. I can't recommend them enough.",
+  },
+];
+
+
 export default function Home() {
-  return <></>;
+  return (
+    <div className="flex flex-col min-h-screen">
+      <main className="flex-grow">
+        <section className="bg-white dark:bg-gray-900/20 py-20 md:py-32">
+          <div className="container mx-auto px-4 grid md:grid-cols-2 gap-12 items-center">
+            <div className="space-y-6">
+              <h1 className="font-headline text-4xl md:text-6xl font-bold text-gray-900 dark:text-white">
+                Navigate Your AI Journey with Confidence
+              </h1>
+              <p className="text-lg text-gray-600 dark:text-gray-300">
+                Nexark AI Navigator helps businesses leverage artificial intelligence to improve operations, drive innovation, and achieve their strategic goals.
+              </p>
+              <div className="flex flex-col sm:flex-row gap-4">
+                <Button asChild size="lg" className="bg-primary hover:bg-primary/90 text-primary-foreground">
+                  <Link href="/contact">Book a Consultation</Link>
+                </Button>
+                <Button asChild size="lg" variant="outline">
+                  <Link href="#services">Learn More</Link>
+                </Button>
+              </div>
+            </div>
+            <div>
+              <Image
+                src="https://placehold.co/600x400.png"
+                data-ai-hint="abstract technology"
+                alt="AI technology abstract"
+                width={600}
+                height={400}
+                className="rounded-lg shadow-xl"
+              />
+            </div>
+          </div>
+        </section>
+
+        <section id="services" className="py-20 md:py-28">
+          <div className="container mx-auto px-4">
+            <div className="text-center mb-12">
+              <h2 className="font-headline text-3xl md:text-4xl font-bold">Our Core Services</h2>
+              <p className="text-lg text-muted-foreground mt-2 max-w-2xl mx-auto">
+                We provide end-to-end AI consulting to unlock your business's full potential.
+              </p>
+            </div>
+            <div className="grid md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+              {services.map((service) => (
+                <Card key={service.title} className="text-center hover:shadow-lg transition-shadow duration-300">
+                  <CardHeader>
+                    <div className="flex justify-center">{service.icon}</div>
+                    <CardTitle className="font-headline text-2xl">{service.title}</CardTitle>
+                  </CardHeader>
+                  <CardContent>
+                    <p className="text-muted-foreground mb-4">{service.description}</p>
+                    <Button variant="link" asChild className="text-primary">
+                      <Link href={service.link}>
+                        Discover More <ArrowRight className="ml-2 h-4 w-4" />
+                      </Link>
+                    </Button>
+                  </CardContent>
+                </Card>
+              ))}
+            </div>
+          </div>
+        </section>
+
+        <section className="bg-white dark:bg-gray-900/20 py-20 md:py-28">
+          <div className="container mx-auto px-4">
+            <div className="text-center mb-12">
+              <h2 className="font-headline text-3xl md:text-4xl font-bold">What Our Clients Say</h2>
+              <p className="text-lg text-muted-foreground mt-2">
+                We're proud to have partnered with innovative businesses.
+              </p>
+            </div>
+            <div className="grid md:grid-cols-3 gap-8">
+              {testimonials.map((testimonial) => (
+                <Card key={testimonial.name} className="flex flex-col">
+                  <CardContent className="pt-6 flex-grow">
+                    <p className="text-muted-foreground italic">"{testimonial.text}"</p>
+                  </CardContent>
+                  <CardHeader className="flex-row items-center gap-4 pt-4">
+                    <Avatar>
+                      <AvatarImage src={testimonial.image} alt={testimonial.name} data-ai-hint={testimonial.dataAiHint} />
+                      <AvatarFallback>{testimonial.avatar}</AvatarFallback>
+                    </Avatar>
+                    <div>
+                      <CardTitle className="text-base font-bold">{testimonial.name}</CardTitle>
+                      <p className="text-sm text-muted-foreground">{testimonial.title}</p>
+                    </div>
+                  </CardHeader>
+                </Card>
+              ))}
+            </div>
+          </div>
+        </section>
+
+        <section className="py-20 md:py-28">
+          <div className="container mx-auto px-4 text-center">
+            <h2 className="font-headline text-3xl md:text-4xl font-bold">Ready to Unlock Your AI Potential?</h2>
+            <p className="text-lg text-muted-foreground mt-4 max-w-2xl mx-auto">
+              Let's discuss how Nexark AI Navigator can help you achieve your business objectives. Schedule a complimentary consultation with our experts today.
+            </p>
+            <div className="mt-8">
+              <Button asChild size="lg" className="bg-accent hover:bg-accent/90 text-accent-foreground">
+                <Link href="/contact">Get In Touch</Link>
+              </Button>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+  );
 }
