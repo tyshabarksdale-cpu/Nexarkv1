@@ -80,7 +80,7 @@ export default function BlogPostPage({ params }: { params: { slug: string } }) {
           <div className="max-w-3xl mx-auto">
             <div className="mb-8">
               <Button variant="ghost" asChild>
-                <Link href="/#blog" className="flex items-center text-muted-foreground">
+                <Link href="/blog" className="flex items-center text-muted-foreground">
                   <ArrowLeft className="h-4 w-4 mr-2" />
                   Back to Blog
                 </Link>
