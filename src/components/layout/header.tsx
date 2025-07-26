@@ -10,9 +10,10 @@ import {
   DropdownMenuItem,
   DropdownMenuTrigger,
 } from "@/components/ui/dropdown-menu";
-import { Menu, ChevronDown, Rocket } from "lucide-react";
+import { Menu, ChevronDown } from "lucide-react";
 import { cn } from "@/lib/utils";
 import { Logo } from "../logo";
+import React from "react";
 
 const navLinks = [
   { href: "/", label: "Home" },
@@ -29,14 +30,23 @@ const navLinks = [
 
 export function Header() {
   const pathname = usePathname();
-  const isLinkActive = (href: string) => pathname === href;
+  const [isSheetOpen, setIsSheetOpen] = React.useState(false);
 
-  const NavLink = ({ href, label }: { href: string, label: string }) => (
+  const isLinkActive = (href: string) => {
+    if (href === "/") {
+      return pathname === href;
+    }
+    return pathname.startsWith(href);
+  };
+  
+  const NavLink = ({ href, label, className }: { href: string, label: string, className?: string }) => (
     <Link
       href={href}
+      onClick={() => setIsSheetOpen(false)}
       className={cn(
         "text-sm font-medium transition-colors hover:text-primary",
-        isLinkActive(href) ? "text-primary" : "text-muted-foreground"
+        isLinkActive(href) ? "text-primary" : "text-muted-foreground",
+        className
       )}
     >
       {label}
@@ -49,7 +59,9 @@ export function Header() {
         link.isDropdown ? (
           <DropdownMenu key={link.label}>
             <DropdownMenuTrigger asChild>
-              <Button variant="ghost" className="flex items-center gap-1 text-sm font-medium text-muted-foreground hover:text-primary">
+              <Button variant="ghost" className={cn("flex items-center gap-1 text-sm font-medium hover:text-primary", 
+                link.items?.some(item => isLinkActive(item.href)) ? 'text-primary' : 'text-muted-foreground'
+              )}>
                 {link.label}
                 <ChevronDown className="h-4 w-4" />
               </Button>
@@ -70,7 +82,7 @@ export function Header() {
   );
 
   const MobileNav = () => (
-    <Sheet>
+    <Sheet open={isSheetOpen} onOpenChange={setIsSheetOpen}>
       <SheetTrigger asChild>
         <Button variant="ghost" size="icon" className="md:hidden">
           <Menu className="h-6 w-6" />
@@ -85,7 +97,7 @@ export function Header() {
               <div key={link.label}>
                 {link.isDropdown ? (
                   <>
-                    <h3 className="font-semibold">{link.label}</h3>
+                    <h3 className={cn("font-semibold", link.items?.some(item => isLinkActive(item.href)) ? 'text-primary' : '')}>{link.label}</h3>
                     <div className="flex flex-col gap-2 mt-2 pl-4 border-l">
                       {link.items?.map(item => <NavLink key={item.label} href={item.href} label={item.label} />)}
                     </div>
