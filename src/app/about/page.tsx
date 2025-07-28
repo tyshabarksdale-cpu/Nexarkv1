@@ -4,6 +4,7 @@ import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Lightbulb, Target, Users, Mountain } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
+import { ButtonCta } from "@/components/ui/button-shiny";
 
 const coreValues = [
     {
@@ -88,10 +89,10 @@ export default function AboutPage() {
             <p className="text-lg text-primary-foreground/80 mt-4 max-w-2xl mx-auto">
               Let's explore how we can work together to build the future of your business.
             </p>
-            <div className="mt-8">
-              <Button asChild size="lg" variant="secondary" className="bg-accent hover:bg-accent/90 text-accent-foreground">
-                <Link href="/contact">Get In Touch</Link>
-              </Button>
+            <div className="mt-8 flex justify-center">
+              <Link href="/contact">
+                <ButtonCta label="Get In Touch" />
+              </Link>
             </div>
           </div>
       </section>
