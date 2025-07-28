@@ -4,6 +4,7 @@ import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { CheckCircle, Lightbulb, BarChart, Users, Target } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
+import { ButtonCta } from "@/components/ui/button-shiny";
 
 const assessmentProcess = [
   {
@@ -48,9 +49,9 @@ export default function AIOpportunityAssessmentPage() {
             <p className="text-lg text-muted-foreground">
               Uncover the hidden potential within your business. Our AI Opportunity Assessment provides a clear, strategic path to leveraging AI for maximum impact and competitive advantage.
             </p>
-            <Button asChild size="lg" className="bg-primary hover:bg-primary/90 text-primary-foreground">
-              <Link href="/contact">Start Your Assessment</Link>
-            </Button>
+            <Link href="/contact">
+              <ButtonCta label="Start Your Assessment" />
+            </Link>
           </div>
           <div>
             <Image
