@@ -1,7 +1,7 @@
 
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
-import Image from "next/image";
+import { ParticleTextEffect } from "@/components/ui/particle-text-effect";
 import Link from "next/link";
 import { ArrowRight, ClipboardCheck, Lightbulb } from "lucide-react";
 
@@ -24,36 +24,7 @@ export default function Home() {
   return (
     <div className="flex flex-col min-h-screen">
       <main className="flex-grow">
-        <section className="bg-background py-20 md:py-32">
-          <div className="container mx-auto px-4 grid md:grid-cols-2 gap-12 items-center">
-            <div className="space-y-6">
-              <h1 className="font-headline text-4xl md:text-6xl font-bold text-gray-900 dark:text-white animate-fade-in">
-                Navigate Your AI Journey with Confidence
-              </h1>
-              <p className="text-lg text-gray-600 dark:text-gray-300">
-                Nexark helps businesses leverage artificial intelligence to improve operations, drive innovation, and achieve their strategic goals.
-              </p>
-              <div className="flex flex-col sm:flex-row gap-4">
-                <Button asChild size="lg" className="bg-primary hover:bg-primary/90 text-primary-foreground">
-                  <Link href="/contact">Book a Discovery Call</Link>
-                </Button>
-                <Button asChild size="lg" variant="outline">
-                  <Link href="#services">Learn More</Link>
-                </Button>
-              </div>
-            </div>
-            <div>
-              <Image
-                src="https://placehold.co/600x400.png"
-                data-ai-hint="abstract technology"
-                alt="AI technology abstract"
-                width={600}
-                height={400}
-                className="rounded-lg shadow-xl"
-              />
-            </div>
-          </div>
-        </section>
+        <ParticleTextEffect words={["Nexark", "AI Navigator", "Welcome"]} />
 
         <section id="services" className="py-20 md:py-28 bg-card">
           <div className="container mx-auto px-4">
