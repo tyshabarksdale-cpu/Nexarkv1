@@ -5,10 +5,16 @@ import { cn } from "@/lib/utils";
 
 interface ButtonCtaProps extends React.ButtonHTMLAttributes<HTMLButtonElement> {
     label?: string | React.ReactNode;
+    children?: React.ReactNode;
     className?: string;
 }
 
-function ButtonCta({ label = "Book a Call", className, ...props }: ButtonCtaProps) {
+function ButtonCta({ label = "Book a Call", children, className, ...props }: ButtonCtaProps) {
+    const content = children || (
+        <span className="text-lg font-light bg-gradient-to-b from-[#D69DDE] to-[#B873F8] bg-clip-text text-transparent drop-shadow-[0_0_12px_rgba(199,135,246,0.4)] tracking-tighter">
+            {label}
+        </span>
+    );
     return (
         <Button
             variant="ghost"
@@ -30,10 +36,8 @@ function ButtonCta({ label = "Book a Call", className, ...props }: ButtonCtaProp
 
             <div className="absolute inset-[2px] shadow-[inset_0_0_15px_rgba(199,135,246,0.15)] rounded-lg" />
 
-            <div className="relative flex items-center justify-center gap-2">
-                <span className="text-lg font-light bg-gradient-to-b from-[#D69DDE] to-[#B873F8] bg-clip-text text-transparent drop-shadow-[0_0_12px_rgba(199,135,246,0.4)] tracking-tighter">
-                    {label}
-                </span>
+            <div className="relative flex items-center justify-center gap-2 text-white">
+                {content}
             </div>
 
             <div className="absolute inset-[2px] opacity-0 transition-opacity duration-300 bg-gradient-to-r from-[#2A1736]/20 via-[#C787F6]/10 to-[#2A1736]/20 group-hover:opacity-100 rounded-lg" />

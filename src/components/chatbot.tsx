@@ -73,9 +73,10 @@ export function Chatbot() {
           className="w-16 h-16 rounded-full"
         >
           <ButtonCta 
-            label={<Bot className="h-8 w-8" />} 
             className="w-16 h-16 rounded-full"
-            />
+            >
+            <Bot className="h-8 w-8" />
+          </ButtonCta>
         </button>
       </div>
 
