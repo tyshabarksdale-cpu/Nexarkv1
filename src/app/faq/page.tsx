@@ -45,7 +45,7 @@ export default function FAQPage() {
         </div>
       </section>
 
-      <section className="py-20 md:py-28 bg-card">
+      <section className="py-10 md:py-14 bg-card">
         <div className="container mx-auto px-4 max-w-3xl">
           <Accordion type="single" collapsible className="w-full">
             {faqs.map((faq, index) => (
