@@ -83,7 +83,7 @@ export default function AboutPage() {
         </div>
       </section>
 
-      <section className="bg-card py-20 md:py-28">
+      <section className="bg-card py-10 md:py-14">
         <div className="container mx-auto px-4 text-center">
             <h2 className="font-headline text-3xl md:text-4xl font-bold">Join Us on the AI Frontier</h2>
             <p className="text-lg text-muted-foreground mt-4 max-w-2xl mx-auto">
