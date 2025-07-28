@@ -4,6 +4,7 @@ import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Search, Bot, Rocket, ShieldCheck } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
+import { ButtonCta } from "@/components/ui/button-shiny";
 
 const phases = [
   {
@@ -54,9 +55,9 @@ export default function FourPhaseModelPage() {
             <p className="text-lg text-muted-foreground">
               From idea to impact, our proven 4-phase methodology ensures your AI projects are delivered on time, within budget, and with measurable results. We turn complex AI ambitions into tangible business outcomes.
             </p>
-            <Button asChild size="lg" className="bg-primary hover:bg-primary/90 text-primary-foreground">
-              <Link href="/contact">Discuss Your Project</Link>
-            </Button>
+            <Link href="/contact">
+              <ButtonCta label="Discuss Your Project" />
+            </Link>
           </div>
         </div>
       </section>
