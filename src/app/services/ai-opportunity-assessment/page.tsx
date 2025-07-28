@@ -109,9 +109,9 @@ export default function AIOpportunityAssessmentPage() {
                 <p className="text-muted-foreground mb-6">
                     Our assessment is the first step towards transforming your business with AI. Let's build your future, together.
                 </p>
-                <Button asChild size="lg" className="w-full bg-accent hover:bg-accent/90 text-accent-foreground">
-                    <Link href="/contact">Book a Free Discovery Call</Link>
-                </Button>
+                <Link href="/contact" className="w-full">
+                    <ButtonCta label="Book a Free Discovery Call" className="w-full" />
+                </Link>
             </div>
           </div>
         </div>
