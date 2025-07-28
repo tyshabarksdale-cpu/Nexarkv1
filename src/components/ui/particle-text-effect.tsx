@@ -138,7 +138,7 @@ interface ParticleTextEffectProps {
   words?: string[]
 }
 
-const DEFAULT_WORDS = ["Welcome", "To", "Nexark"]
+const DEFAULT_WORDS = ["Hello", "Welcome", "To", "Nexark"]
 
 export function ParticleTextEffect({ words = DEFAULT_WORDS }: ParticleTextEffectProps) {
   const canvasRef = useRef<HTMLCanvasElement>(null)
