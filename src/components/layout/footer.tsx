@@ -1,7 +1,7 @@
 
 import { Logo } from "../logo";
 import Link from "next/link";
-import { Github, Twitter, Linkedin } from "lucide-react";
+import { Instagram, Twitter, Linkedin } from "lucide-react";
 
 export function Footer() {
   return (
@@ -51,9 +51,9 @@ export function Footer() {
              <div>
               <h3 className="font-semibold font-headline text-gray-900 dark:text-white">Connect</h3>
               <div className="flex mt-4 space-x-4">
-                <Link href="#" className="text-muted-foreground hover:text-primary"><Twitter /></Link>
-                <Link href="#" className="text-muted-foreground hover:text-primary"><Github /></Link>
+                <Link href="#" className="text-muted-foreground hover:text-primary"><Instagram /></Link>
                 <Link href="#" className="text-muted-foreground hover:text-primary"><Linkedin /></Link>
+                <Link href="#" className="text-muted-foreground hover:text-primary"><Twitter /></Link>
               </div>
             </div>
           </div>
