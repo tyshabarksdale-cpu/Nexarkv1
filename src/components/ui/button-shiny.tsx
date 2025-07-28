@@ -4,7 +4,7 @@ import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
 
 interface ButtonCtaProps extends React.ButtonHTMLAttributes<HTMLButtonElement> {
-    label?: string;
+    label?: string | React.ReactNode;
     className?: string;
 }
 

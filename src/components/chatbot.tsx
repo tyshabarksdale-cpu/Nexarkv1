@@ -1,3 +1,4 @@
+
 "use client";
 
 import { useState, useRef, useEffect, useTransition } from "react";
@@ -8,6 +9,7 @@ import { ScrollArea } from "@/components/ui/scroll-area";
 import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar";
 import { leadQualificationChatbot } from "@/ai/flows/lead-qualification-chatbot";
 import { cn } from "@/lib/utils";
+import { ButtonCta } from "@/components/ui/button-shiny";
 
 type Message = {
   role: "user" | "bot";
@@ -65,14 +67,16 @@ export function Chatbot() {
   return (
     <>
       <div className={cn("fixed bottom-4 right-4 z-50 transition-transform duration-300 ease-in-out", isOpen ? "translate-x-[500px]" : "translate-x-0")}>
-        <Button
-          size="icon"
-          className="rounded-full w-16 h-16 bg-primary hover:bg-primary/90 shadow-lg"
+        <button
           onClick={() => setIsOpen(true)}
           aria-label="Open Chatbot"
+          className="w-16 h-16 rounded-full"
         >
-          <Bot className="h-8 w-8" />
-        </Button>
+          <ButtonCta 
+            label={<Bot className="h-8 w-8" />} 
+            className="w-16 h-16 rounded-full"
+            />
+        </button>
       </div>
 
       <div
