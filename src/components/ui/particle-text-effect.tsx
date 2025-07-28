@@ -309,7 +309,7 @@ export function ParticleTextEffect({ words = DEFAULT_WORDS }: ParticleTextEffect
 
     // Auto-advance words
     frameCountRef.current++
-    const frameDelay = isMobile ? 120 : 300 // 2 seconds for mobile, 5 seconds for desktop
+    const frameDelay = isMobile ? 180 : 300 // 3 seconds for mobile, 5 seconds for desktop
     if (frameCountRef.current % frameDelay === 0) {
       wordIndexRef.current = (wordIndexRef.current + 1) % (words.length || 1)
       nextWord(words[wordIndexRef.current], canvas)
