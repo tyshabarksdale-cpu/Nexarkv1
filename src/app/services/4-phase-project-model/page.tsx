@@ -96,7 +96,7 @@ export default function FourPhaseModelPage() {
         </div>
       </section>
 
-      <section className="bg-background py-20 md:py-28">
+      <section className="bg-background pt-10 md:pt-14 pb-20 md:pb-28">
         <div className="container mx-auto px-4 text-center">
             <h2 className="font-headline text-3xl md:text-4xl font-bold">Ready to Start Your AI Project?</h2>
             <p className="text-lg text-muted-foreground mt-4 max-w-2xl mx-auto">
