@@ -67,17 +67,13 @@ export function Chatbot() {
   return (
     <>
       <div className={cn("fixed bottom-4 right-4 z-50 transition-transform duration-300 ease-in-out", isOpen ? "translate-x-[500px]" : "translate-x-0")}>
-        <button
+        <ButtonCta
           onClick={() => setIsOpen(true)}
           aria-label="Open Chatbot"
           className="w-16 h-16 rounded-full"
         >
-          <ButtonCta 
-            className="w-16 h-16 rounded-full"
-            >
-            <Bot className="h-8 w-8" />
-          </ButtonCta>
-        </button>
+          <Bot className="h-8 w-8" />
+        </ButtonCta>
       </div>
 
       <div
