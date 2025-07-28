@@ -1,7 +1,7 @@
 
 "use client"
 
-import { useEffect, useRef } from "react"
+import { useEffect, useRef, useState } from "react"
 import { useIsMobile } from "@/hooks/use-mobile"
 
 interface Vector2D {
@@ -150,6 +150,12 @@ export function ParticleTextEffect({ words = DEFAULT_WORDS }: ParticleTextEffect
   const wordIndexRef = useRef(0)
   const mouseRef = useRef({ x: 0, y: 0, isPressed: false, isRightClick: false })
   const isMobile = useIsMobile()
+  const [hasMounted, setHasMounted] = useState(false)
+
+
+  useEffect(() => {
+    setHasMounted(true)
+  }, []);
 
   const pixelSteps = 6
   const drawAsPoints = true
@@ -319,6 +325,7 @@ export function ParticleTextEffect({ words = DEFAULT_WORDS }: ParticleTextEffect
   }
 
   useEffect(() => {
+    if (!hasMounted) return;
     const canvas = canvasRef.current
     if (!canvas) return
 
@@ -371,9 +378,9 @@ export function ParticleTextEffect({ words = DEFAULT_WORDS }: ParticleTextEffect
         canvas.removeEventListener("contextmenu", handleContextMenu)
       }
     }
-  }, [words, isMobile])
+  }, [words, isMobile, hasMounted])
 
-  if (isMobile === undefined) {
+  if (!hasMounted) {
     return <div className="flex flex-col items-center justify-center min-h-[50vh] md:min-h-screen bg-black p-4" />
   }
 
