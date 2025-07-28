@@ -138,7 +138,7 @@ interface ParticleTextEffectProps {
   words?: string[]
 }
 
-const DEFAULT_WORDS = ["HELLO", "Welcome to", "Nexark"]
+const DEFAULT_WORDS = ["Welcome", "To", "Nexark"]
 
 export function ParticleTextEffect({ words = DEFAULT_WORDS }: ParticleTextEffectProps) {
   const canvasRef = useRef<HTMLCanvasElement>(null)
@@ -307,7 +307,7 @@ export function ParticleTextEffect({ words = DEFAULT_WORDS }: ParticleTextEffect
     // Auto-advance words
     frameCountRef.current++
     if (frameCountRef.current % 240 === 0) {
-      wordIndexRef.current = (wordIndexRef.current + 1) % words.length
+      wordIndexRef.current = (wordIndexRef.current + 1) % (words.length || 1)
       nextWord(words[wordIndexRef.current], canvas)
     }
 
@@ -365,7 +365,7 @@ export function ParticleTextEffect({ words = DEFAULT_WORDS }: ParticleTextEffect
       canvas.removeEventListener("mousemove", handleMouseMove)
       canvas.removeEventListener("contextmenu", handleContextMenu)
     }
-  }, [])
+  }, [words])
 
   return (
     <div className="flex flex-col items-center justify-center min-h-screen bg-black p-4">
