@@ -1,6 +1,7 @@
 "use client"
 
 import { useEffect, useRef } from "react"
+import { useIsMobile } from "@/hooks/use-mobile"
 
 interface Vector2D {
   x: number
@@ -147,6 +148,7 @@ export function ParticleTextEffect({ words = DEFAULT_WORDS }: ParticleTextEffect
   const frameCountRef = useRef(0)
   const wordIndexRef = useRef(0)
   const mouseRef = useRef({ x: 0, y: 0, isPressed: false, isRightClick: false })
+  const isMobile = useIsMobile()
 
   const pixelSteps = 6
   const drawAsPoints = true
@@ -183,7 +185,7 @@ export function ParticleTextEffect({ words = DEFAULT_WORDS }: ParticleTextEffect
 
     // Draw text
     offscreenCtx.fillStyle = "white"
-    offscreenCtx.font = "bold 100px Arial"
+    offscreenCtx.font = "bold 150px Arial"
     offscreenCtx.textAlign = "center"
     offscreenCtx.textBaseline = "middle"
     offscreenCtx.fillText(word, canvas.width / 2, canvas.height / 2)
@@ -235,7 +237,7 @@ export function ParticleTextEffect({ words = DEFAULT_WORDS }: ParticleTextEffect
           particle.pos.y = randomPos.y
 
           particle.maxSpeed = Math.random() * 6 + 4
-          particle.maxForce = particle.maxSpeed * 0.05
+          particle.maxForce = particle.maxSpeed * 0.04
           particle.particleSize = Math.random() * 6 + 6
           particle.colorBlendRate = Math.random() * 0.0275 + 0.0025
 
@@ -306,7 +308,8 @@ export function ParticleTextEffect({ words = DEFAULT_WORDS }: ParticleTextEffect
 
     // Auto-advance words
     frameCountRef.current++
-    if (frameCountRef.current % 300 === 0) {
+    const frameDelay = isMobile ? 240 : 300 // 4 seconds for mobile, 5 seconds for desktop
+    if (frameCountRef.current % frameDelay === 0) {
       wordIndexRef.current = (wordIndexRef.current + 1) % (words.length || 1)
       nextWord(words[wordIndexRef.current], canvas)
     }
@@ -365,7 +368,7 @@ export function ParticleTextEffect({ words = DEFAULT_WORDS }: ParticleTextEffect
       canvas.removeEventListener("mousemove", handleMouseMove)
       canvas.removeEventListener("contextmenu", handleContextMenu)
     }
-  }, [words])
+  }, [words, isMobile])
 
   return (
     <div className="flex flex-col items-center justify-center min-h-[50vh] md:min-h-screen bg-black p-4">
