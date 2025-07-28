@@ -101,13 +101,15 @@ export function Header() {
               <div key={link.label}>
                 {link.isDropdown ? (
                   <>
-                    <h3 className={cn("font-semibold", link.items?.some(item => isLinkActive(item.href)) ? 'text-primary' : '')}>{link.label}</h3>
+                    <h3 className={cn("font-semibold text-lg", link.items?.some(item => isLinkActive(item.href)) ? 'text-primary' : '')}>{link.label}</h3>
                     <div className="flex flex-col gap-2 mt-2 pl-4 border-l">
                       {link.items?.map(item => <NavLink key={item.label} href={item.href} label={item.label} />)}
                     </div>
                   </>
                 ) : (
-                  <NavLink href={link.href!} label={link.label} />
+                  <h3 className={cn("font-semibold text-lg", isLinkActive(link.href!) ? 'text-primary' : 'text-foreground')}>
+                     <Link href={link.href!} onClick={() => setIsSheetOpen(false)}>{link.label}</Link>
+                  </h3>
                 )}
               </div>
             ))}
