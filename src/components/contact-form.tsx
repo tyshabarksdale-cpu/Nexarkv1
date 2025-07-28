@@ -3,7 +3,6 @@
 import { useForm } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
 import { z } from "zod";
-import { Button } from "@/components/ui/button";
 import {
   Form,
   FormControl,
@@ -17,6 +16,7 @@ import { Textarea } from "@/components/ui/textarea";
 import { useToast } from "@/hooks/use-toast";
 import { submitContactForm } from "@/app/actions";
 import { useState, useTransition } from "react";
+import { ButtonCta } from "@/components/ui/button-shiny";
 
 const formSchema = z.object({
   name: z.string().min(2, {
@@ -124,9 +124,12 @@ export function ContactForm() {
             </FormItem>
           )}
         />
-        <Button type="submit" className="w-full" disabled={isPending}>
-          {isPending ? "Sending..." : "Send Message"}
-        </Button>
+        <ButtonCta
+          type="submit"
+          className="w-full"
+          disabled={isPending}
+          label={isPending ? "Sending..." : "Send Message"}
+        />
       </form>
     </Form>
   );
