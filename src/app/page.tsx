@@ -24,7 +24,7 @@ export default function Home() {
   return (
     <div className="flex flex-col min-h-screen">
       <main className="flex-grow">
-        <ParticleTextEffect words={["Welcome", "To", "Nexark"]} />
+        <ParticleTextEffect words={["Hello", "Welcome", "To", "Nexark"]} />
 
         <section id="services" className="py-20 md:py-28 bg-card">
           <div className="container mx-auto px-4">
