@@ -2,6 +2,7 @@
 import { ContactForm } from "@/components/contact-form";
 import { Mail, Phone, MapPin } from "lucide-react";
 import Image from "next/image";
+import { ButtonCta } from "@/components/ui/button-shiny";
 
 export default function ContactPage() {
   return (
@@ -47,8 +48,8 @@ export default function ContactPage() {
                   <p className="text-muted-foreground mb-4">
                       The fastest way to get started is to book a free discovery call directly on our calendar.
                   </p>
-                  <a href="https://calendly.com/your-link" target="_blank" rel="noopener noreferrer" className="inline-block px-8 py-3 bg-accent text-accent-foreground font-semibold rounded-lg hover:bg-accent/90 transition-colors">
-                      Book Now
+                  <a href="https://calendly.com/your-link" target="_blank" rel="noopener noreferrer">
+                    <ButtonCta label="Book Now" />
                   </a>
               </div>
               <div>
