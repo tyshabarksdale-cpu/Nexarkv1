@@ -15,12 +15,21 @@ export function Footer() {
             </p>
           </div>
           <div className="md:col-span-2 grid grid-cols-2 sm:grid-cols-4 gap-8">
-            <div>
-              <h3 className="font-semibold font-headline text-gray-900 dark:text-white">Services</h3>
-              <ul className="mt-4 space-y-2">
-                <li><Link href="/services/ai-opportunity-assessment" className="text-muted-foreground hover:text-primary">AI Assessment</Link></li>
-                <li><Link href="/services/4-phase-project-model" className="text-muted-foreground hover:text-primary">4-Phase Model</Link></li>
-              </ul>
+            <div className="space-y-8 sm:space-y-0">
+              <div>
+                <h3 className="font-semibold font-headline text-gray-900 dark:text-white">Services</h3>
+                <ul className="mt-4 space-y-2">
+                  <li><Link href="/services/ai-opportunity-assessment" className="text-muted-foreground hover:text-primary">AI Assessment</Link></li>
+                  <li><Link href="/services/4-phase-project-model" className="text-muted-foreground hover:text-primary">4-Phase Model</Link></li>
+                </ul>
+              </div>
+              <div className="sm:hidden">
+                <h3 className="font-semibold font-headline text-gray-900 dark:text-white">Legal</h3>
+                <ul className="mt-4 space-y-2">
+                  <li><Link href="#" className="text-muted-foreground hover:text-primary">Privacy Policy</Link></li>
+                  <li><Link href="#" className="text-muted-foreground hover:text-primary">Terms of Service</Link></li>
+                </ul>
+              </div>
             </div>
             <div>
               <h3 className="font-semibold font-headline text-gray-900 dark:text-white">Company</h3>
@@ -32,7 +41,7 @@ export function Footer() {
                 <li><Link href="/contact" className="text-muted-foreground hover:text-primary">Contact</Link></li>
               </ul>
             </div>
-            <div>
+            <div className="hidden sm:block">
               <h3 className="font-semibold font-headline text-gray-900 dark:text-white">Legal</h3>
               <ul className="mt-4 space-y-2">
                 <li><Link href="#" className="text-muted-foreground hover:text-primary">Privacy Policy</Link></li>
