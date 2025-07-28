@@ -83,10 +83,10 @@ export default function AboutPage() {
         </div>
       </section>
 
-      <section className="bg-primary text-primary-foreground py-20 md:py-28">
+      <section className="bg-card py-20 md:py-28">
         <div className="container mx-auto px-4 text-center">
             <h2 className="font-headline text-3xl md:text-4xl font-bold">Join Us on the AI Frontier</h2>
-            <p className="text-lg text-primary-foreground/80 mt-4 max-w-2xl mx-auto">
+            <p className="text-lg text-muted-foreground mt-4 max-w-2xl mx-auto">
               Let's explore how we can work together to build the future of your business.
             </p>
             <div className="mt-8 flex justify-center">
