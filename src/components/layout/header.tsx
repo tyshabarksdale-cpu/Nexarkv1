@@ -15,6 +15,7 @@ import { Menu, ChevronDown } from "lucide-react";
 import { cn } from "@/lib/utils";
 import { Logo } from "../logo";
 import React from "react";
+import { ButtonCta } from "../ui/button-shiny";
 
 const navLinks = [
   { href: "/", label: "Home" },
@@ -110,6 +111,11 @@ export function Header() {
                 )}
               </div>
             ))}
+             <div className="mt-4">
+              <a href="https://calendly.com/your-link" target="_blank" rel="noopener noreferrer" className="w-full">
+                <ButtonCta className="w-full" />
+              </a>
+            </div>
           </nav>
         </div>
       </SheetContent>
@@ -122,9 +128,9 @@ export function Header() {
         <Logo />
         <DesktopNav />
         <div className="flex items-center gap-2">
-            <Button asChild className="hidden md:inline-flex bg-primary hover:bg-primary/90 text-primary-foreground">
-              <a href="https://calendly.com/your-link" target="_blank" rel="noopener noreferrer">Book a Call</a>
-            </Button>
+            <a href="https://calendly.com/your-link" target="_blank" rel="noopener noreferrer" className="hidden md:inline-flex">
+              <ButtonCta />
+            </a>
             <MobileNav />
         </div>
       </div>
