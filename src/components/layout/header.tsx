@@ -63,7 +63,7 @@ export function Header() {
         link.isDropdown ? (
           <DropdownMenu key={link.label}>
             <DropdownMenuTrigger asChild>
-              <Button variant="ghost" className={cn("flex items-center gap-1 text-sm font-medium hover:text-primary", 
+              <Button variant="ghost" className={cn("flex items-center gap-1 text-sm font-medium hover:text-primary focus:bg-transparent focus:text-primary", 
                 link.items?.some(item => isLinkActive(item.href)) ? 'text-primary' : 'text-muted-foreground'
               )}>
                 {link.label}
