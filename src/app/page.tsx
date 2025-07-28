@@ -27,7 +27,7 @@ export default function Home() {
       <main className="flex-grow">
         <ParticleTextEffect words={["Hello", "Welcome", "To", "Nexark"]} />
 
-        <section id="services" className="py-20 md:py-28 bg-card">
+        <section id="services" className="py-10 md:py-14 bg-card">
           <div className="container mx-auto px-4">
             <div className="text-center mb-12">
               <h2 className="font-headline text-3xl md:text-4xl font-bold">Our Core Services</h2>
