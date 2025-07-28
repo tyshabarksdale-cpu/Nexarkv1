@@ -22,7 +22,11 @@ export function Chatbot() {
   const [input, setInput] = useState("");
   const scrollAreaRef = useRef<HTMLDivElement>(null);
   const [isPending, startTransition] = useTransition();
+  const [isMounted, setIsMounted] = useState(false);
 
+  useEffect(() => {
+    setIsMounted(true);
+  }, []);
 
   useEffect(() => {
     if (isOpen && messages.length === 0) {
@@ -64,16 +68,23 @@ export function Chatbot() {
     });
   };
 
+  if (!isMounted) {
+    return null;
+  }
+
   return (
     <>
       <div className={cn("fixed bottom-4 right-4 z-50 transition-transform duration-300 ease-in-out", isOpen ? "translate-x-[500px]" : "translate-x-0")}>
-        <ButtonCta
-          onClick={() => setIsOpen(true)}
-          aria-label="Open Chatbot"
-          className="w-16 h-16 rounded-full"
+        <Button
+            onClick={() => setIsOpen(true)}
+            aria-label="Open Chatbot"
+            className="w-16 h-16 rounded-full p-0"
+            asChild
         >
-          <Bot className="h-8 w-8" />
-        </ButtonCta>
+            <ButtonCta className="w-16 h-16 rounded-full">
+                <Bot className="h-8 w-8" />
+            </ButtonCta>
+        </Button>
       </div>
 
       <div
