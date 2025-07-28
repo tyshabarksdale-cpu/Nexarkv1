@@ -4,7 +4,7 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { Button } from "@/components/ui/button";
-import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet";
+import { Sheet, SheetContent, SheetHeader, SheetTitle, SheetTrigger } from "@/components/ui/sheet";
 import {
   DropdownMenu,
   DropdownMenuContent,
@@ -94,6 +94,9 @@ export function Header() {
         </Button>
       </SheetTrigger>
       <SheetContent side="left">
+        <SheetHeader>
+          <SheetTitle className="sr-only">Main Menu</SheetTitle>
+        </SheetHeader>
         <div className="p-4">
           <Logo />
           <nav className="mt-8 flex flex-col gap-4">
@@ -107,11 +110,7 @@ export function Header() {
                     </div>
                   </>
                 ) : (
-                  <Link href={link.href!} onClick={() => setIsSheetOpen(false)}>
-                     <div className={cn("font-semibold text-lg", isLinkActive(link.href!) ? 'text-primary' : 'text-foreground')}>
-                      {link.label}
-                     </div>
-                  </Link>
+                   <NavLink href={link.href!} label={link.label} className={cn("font-semibold text-lg", isLinkActive(link.href!) ? 'text-primary' : 'text-foreground')} />
                 )}
               </div>
             ))}
