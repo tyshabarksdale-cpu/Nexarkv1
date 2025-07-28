@@ -306,7 +306,7 @@ export function ParticleTextEffect({ words = DEFAULT_WORDS }: ParticleTextEffect
 
     // Auto-advance words
     frameCountRef.current++
-    if (frameCountRef.current % 240 === 0) {
+    if (frameCountRef.current % 300 === 0) {
       wordIndexRef.current = (wordIndexRef.current + 1) % (words.length || 1)
       nextWord(words[wordIndexRef.current], canvas)
     }
