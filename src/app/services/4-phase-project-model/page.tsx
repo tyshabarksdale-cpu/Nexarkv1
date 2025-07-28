@@ -103,9 +103,9 @@ export default function FourPhaseModelPage() {
               Let our structured process guide you from concept to a fully deployed AI solution.
             </p>
             <div className="mt-8">
-              <Button asChild size="lg" className="bg-accent hover:bg-accent/90 text-accent-foreground">
-                <Link href="/contact">Schedule a Consultation</Link>
-              </Button>
+              <Link href="/contact">
+                <ButtonCta label="Schedule a Consultation" />
+              </Link>
             </div>
           </div>
       </section>
