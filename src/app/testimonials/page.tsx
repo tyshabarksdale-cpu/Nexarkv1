@@ -2,6 +2,7 @@
 import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar";
 import { ButtonCta } from "@/components/ui/button-shiny";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
+import { GlowCard } from "@/components/ui/glow-card";
 import Link from "next/link";
 
 const testimonials = [
@@ -71,7 +72,7 @@ export default function TestimonialsPage() {
                 <div className="container mx-auto px-4">
                     <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
                         {testimonials.map((testimonial) => (
-                            <Card key={testimonial.name} className="flex flex-col bg-background hover:shadow-lg transition-shadow duration-300">
+                             <GlowCard key={testimonial.name} glowColor="purple" className="flex flex-col bg-background transition-shadow duration-300 p-0">
                                 <CardContent className="pt-6 flex-grow">
                                     <p className="text-muted-foreground italic">"{testimonial.text}"</p>
                                 </CardContent>
@@ -85,7 +86,7 @@ export default function TestimonialsPage() {
                                         <p className="text-sm text-muted-foreground">{testimonial.title}</p>
                                     </div>
                                 </CardHeader>
-                            </Card>
+                            </GlowCard>
                         ))}
                     </div>
                 </div>
