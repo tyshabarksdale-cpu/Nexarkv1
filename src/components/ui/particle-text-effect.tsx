@@ -368,7 +368,7 @@ export function ParticleTextEffect({ words = DEFAULT_WORDS }: ParticleTextEffect
   }, [words])
 
   return (
-    <div className="flex flex-col items-center justify-center min-h-screen bg-black p-4">
+    <div className="flex flex-col items-center justify-center min-h-[50vh] md:min-h-screen bg-black p-4">
       <canvas
         ref={canvasRef}
         className="border border-gray-800 rounded-lg shadow-2xl"
