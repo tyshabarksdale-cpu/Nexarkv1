@@ -104,7 +104,7 @@ export default function FourPhaseModelPage() {
             </p>
             <div className="mt-8">
               <Link href="/contact">
-                <ButtonCta label="Schedule a Consultation" />
+                <ButtonCta label="Schedule a Discovery Call" />
               </Link>
             </div>
           </div>
