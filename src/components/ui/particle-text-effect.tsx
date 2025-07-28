@@ -149,7 +149,6 @@ export function ParticleTextEffect({ words = DEFAULT_WORDS }: ParticleTextEffect
   const frameCountRef = useRef(0)
   const wordIndexRef = useRef(0)
   const mouseRef = useRef({ x: 0, y: 0, isPressed: false, isRightClick: false })
-  const isMobile = useIsMobile()
   const [hasMounted, setHasMounted] = useState(false)
 
 
@@ -315,7 +314,7 @@ export function ParticleTextEffect({ words = DEFAULT_WORDS }: ParticleTextEffect
 
     // Auto-advance words
     frameCountRef.current++
-    const frameDelay = isMobile ? 240 : 300 // 4 seconds for mobile, 5 seconds for desktop
+    const frameDelay = 300 // 5 seconds 
     if (frameCountRef.current % frameDelay === 0) {
       wordIndexRef.current = (wordIndexRef.current + 1) % (words.length || 1)
       nextWord(words[wordIndexRef.current], canvas)
@@ -378,7 +377,7 @@ export function ParticleTextEffect({ words = DEFAULT_WORDS }: ParticleTextEffect
         canvas.removeEventListener("contextmenu", handleContextMenu)
       }
     }
-  }, [words, isMobile, hasMounted])
+  }, [words, hasMounted])
 
   if (!hasMounted) {
     return <div className="flex flex-col items-center justify-center min-h-[50vh] md:min-h-screen bg-black p-4" />
@@ -396,3 +395,5 @@ export function ParticleTextEffect({ words = DEFAULT_WORDS }: ParticleTextEffect
     </div>
   )
 }
+
+    
