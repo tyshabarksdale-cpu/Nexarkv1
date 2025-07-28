@@ -107,9 +107,11 @@ export function Header() {
                     </div>
                   </>
                 ) : (
-                  <h3 className={cn("font-semibold text-lg", isLinkActive(link.href!) ? 'text-primary' : 'text-foreground')}>
-                     <Link href={link.href!} onClick={() => setIsSheetOpen(false)}>{link.label}</Link>
-                  </h3>
+                  <Link href={link.href!} onClick={() => setIsSheetOpen(false)}>
+                     <div className={cn("font-semibold text-lg", isLinkActive(link.href!) ? 'text-primary' : 'text-foreground')}>
+                      {link.label}
+                     </div>
+                  </Link>
                 )}
               </div>
             ))}
