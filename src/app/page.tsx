@@ -4,6 +4,7 @@ import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { ParticleTextEffect } from "@/components/ui/particle-text-effect";
 import Link from "next/link";
 import { ArrowRight, ClipboardCheck, Lightbulb } from "lucide-react";
+import { ButtonCta } from "@/components/ui/button-shiny";
 
 const services = [
   {
@@ -61,10 +62,10 @@ export default function Home() {
             <p className="text-lg text-muted-foreground mt-4 max-w-2xl mx-auto">
               Let's discuss how Nexark can help you achieve your business objectives. Schedule a complimentary discovery call with our experts today.
             </p>
-            <div className="mt-8">
-              <Button asChild size="lg" className="bg-accent hover:bg-accent/90 text-accent-foreground">
-                <Link href="/contact">Get In Touch</Link>
-              </Button>
+            <div className="mt-8 flex justify-center">
+                <Link href="/contact">
+                  <ButtonCta label="Get In Touch" />
+                </Link>
             </div>
           </div>
         </section>
