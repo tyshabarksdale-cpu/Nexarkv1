@@ -8,6 +8,7 @@ import {
 } from "@/components/ui/accordion"
 import { Button } from "@/components/ui/button";
 import Link from "next/link";
+import { ButtonCta } from "@/components/ui/button-shiny";
 
 const faqs = [
     {
@@ -59,16 +60,16 @@ export default function FAQPage() {
         </div>
       </section>
 
-      <section className="bg-primary text-primary-foreground py-20 md:py-28">
+      <section className="bg-background py-20 md:py-28">
         <div className="container mx-auto px-4 text-center">
             <h2 className="font-headline text-3xl md:text-4xl font-bold">Still Have Questions?</h2>
-            <p className="text-lg text-primary-foreground/80 mt-4 max-w-2xl mx-auto">
+            <p className="text-lg text-muted-foreground mt-4 max-w-2xl mx-auto">
               Our team is ready to help you on your AI journey. Get in touch with us for a personalized discussion.
             </p>
             <div className="mt-8">
-              <Button asChild size="lg" variant="secondary" className="bg-accent hover:bg-accent/90 text-accent-foreground">
-                <Link href="/contact">Contact Us</Link>
-              </Button>
+                <Link href="/contact">
+                  <ButtonCta label="Contact Us" />
+                </Link>
             </div>
           </div>
       </section>
