@@ -70,7 +70,7 @@ export default function TestimonialsPage() {
 
             <section className="py-10 bg-card">
                 <div className="container mx-auto px-4">
-                    <div className="grid gap-12 md:grid-cols-2 lg:grid-cols-3">
+                    <div className="grid gap-12 md:gap-8 lg:gap-12 md:grid-cols-2 lg:grid-cols-3">
                         {testimonials.map((testimonial) => (
                              <GlowCard key={testimonial.name} customSize glowColor="purple" className="flex flex-col bg-background transition-shadow duration-300 p-0">
                                 <CardContent className="pt-6 flex-grow">
