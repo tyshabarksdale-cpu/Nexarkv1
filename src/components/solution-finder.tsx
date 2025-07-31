@@ -83,6 +83,11 @@ export function SolutionFinder() {
   const [selectedPainPoint, setSelectedPainPoint] = React.useState("");
   const [painPoints, setPainPoints] = React.useState<PainPoint[]>([]);
   const [solution, setSolution] = React.useState("Your solution will appear here.");
+  const [isMounted, setIsMounted] = React.useState(false);
+
+  React.useEffect(() => {
+    setIsMounted(true);
+  }, []);
 
   const handleCareerChange = (value: string) => {
     setSelectedCareer(value);
@@ -105,6 +110,10 @@ export function SolutionFinder() {
       setSolution("Please select a pain point.");
     }
   };
+
+  if (!isMounted) {
+    return null;
+  }
 
   return (
     <section className="bg-background py-20 md:py-28">
