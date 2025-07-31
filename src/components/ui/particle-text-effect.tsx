@@ -387,12 +387,14 @@ export function ParticleTextEffect({ words = DEFAULT_WORDS }: ParticleTextEffect
     <div className="flex flex-col items-center justify-center pt-4 bg-black px-2">
       <canvas
         ref={canvasRef}
-        className="rounded-lg border-2 border-primary"
+        className="rounded-lg"
         style={{ maxWidth: "100%", height: "auto" }}
       />
     </div>
   )
 }
+    
+
     
 
     
