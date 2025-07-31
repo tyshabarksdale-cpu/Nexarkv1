@@ -70,6 +70,101 @@ const solutionsData = {
       },
     ],
   },
+  lifeCoach: {
+    painPoints: [
+      {
+        value: "content-creation",
+        label: "Creating Inspiring Content",
+        solution: "Our AI can help draft motivational posts, video scripts, and course materials tailored to your audience.",
+      },
+      {
+        value: "audience-engagement",
+        label: "Engaging with Your Community",
+        solution: "Use our AI-powered tools to analyze comments and messages to identify key themes and automate responses.",
+      },
+      {
+        value: "scheduling-clients",
+        label: "Scheduling and Client Management",
+        solution: "Our intelligent scheduling system automates bookings and sends personalized reminders to your clients.",
+      },
+    ],
+  },
+  landscaping: {
+    painPoints: [
+      {
+        value: "job-quoting",
+        label: "Quoting Jobs Accurately",
+        solution: "Upload property photos and dimensions to get AI-assisted quotes that account for materials, labor, and complexity.",
+      },
+      {
+        value: "route-optimization",
+        label: "Optimizing Crew Routes",
+        solution: "Our AI algorithm plans the most efficient daily routes for your crews, saving fuel and time.",
+      },
+      {
+        value: "seasonal-planning",
+        label: "Seasonal Service Planning",
+        solution: "Get AI-driven predictions for service demand (e.g., aeration, cleanup) based on weather patterns and historical data.",
+      },
+    ],
+  },
+  localRetail: {
+    painPoints: [
+      {
+        value: "inventory-management",
+        label: "Managing Inventory",
+        solution: "Our AI system analyzes sales data to predict demand, suggest reorder points, and minimize overstock.",
+      },
+      {
+        value: "local-marketing",
+        label: "Effective Local Marketing",
+        solution: "Use our tools to generate targeted social media ads and email campaigns for customers in your area.",
+      },
+      {
+        value: "customer-loyalty",
+        label: "Building Customer Loyalty",
+        solution: "We can help you set up an AI-powered loyalty program that offers personalized rewards and recommendations.",
+      },
+    ],
+  },
+  yachtServices: {
+    painPoints: [
+      {
+        value: "maintenance-scheduling",
+        label: "Predictive Maintenance Scheduling",
+        solution: "Our AI analyzes engine data and usage patterns to predict maintenance needs before issues arise, ensuring vessel readiness.",
+      },
+      {
+        value: "charter-booking",
+        label: "Optimizing Charter Bookings",
+        solution: "Our AI-powered system manages inquiries, automates booking confirmations, and suggests dynamic pricing for charters.",
+      },
+      {
+        value: "crew-management",
+        label: "Streamlining Crew Management",
+        solution: "Use our platform to manage crew certifications, schedules, and payroll with AI-assisted compliance checks.",
+      },
+    ],
+  },
+  consumerBrand: {
+    painPoints: [
+      {
+        value: "customer-feedback",
+        label: "Analyzing Customer Feedback",
+        solution: "Our AI tools process reviews and social media comments to provide actionable insights on product sentiment and feature requests.",
+      },
+      {
+        value: "supply-chain",
+        label: "Optimizing Supply Chain",
+        solution: "We use AI to forecast demand, manage supplier relationships, and identify potential disruptions in your supply chain.",
+      },
+      {
+        value: "personalized-marketing",
+        label: "Personalized Marketing at Scale",
+        solution: "Our platform helps you create personalized email and ad campaigns based on customer behavior and purchase history.",
+      },
+    ],
+  },
 };
 
 type PainPoint = {
@@ -131,19 +226,24 @@ export function SolutionFinder() {
             <div className="space-y-6">
               <div className="grid gap-2">
                 <Label htmlFor="career-select" className="font-semibold">
-                  1. Choose Your Career:
+                  1. Choose Your Career/Industry:
                 </Label>
                 <Select
                   onValueChange={handleCareerChange}
                   value={selectedCareer}
                 >
                   <SelectTrigger id="career-select">
-                    <SelectValue placeholder="--Please choose a career--" />
+                    <SelectValue placeholder="--Please choose an option--" />
                   </SelectTrigger>
                   <SelectContent>
                     <SelectItem value="teacher">Teacher</SelectItem>
                     <SelectItem value="developer">Web Developer</SelectItem>
                     <SelectItem value="marketer">Marketer</SelectItem>
+                    <SelectItem value="lifeCoach">Life Coach / Influencer</SelectItem>
+                    <SelectItem value="landscaping">Landscaping Company</SelectItem>
+                    <SelectItem value="localRetail">Local Retail</SelectItem>
+                    <SelectItem value="yachtServices">Yacht Services</SelectItem>
+                    <SelectItem value="consumerBrand">Small Consumer Brand</SelectItem>
                   </SelectContent>
                 </Select>
               </div>
@@ -158,7 +258,7 @@ export function SolutionFinder() {
                   disabled={!selectedCareer}
                 >
                   <SelectTrigger id="pain-point-select">
-                    <SelectValue placeholder={!selectedCareer ? "--First, choose a career--" : "--Select a pain point--"} />
+                    <SelectValue placeholder={!selectedCareer ? "--First, choose an option--" : "--Select a pain point--"} />
                   </SelectTrigger>
                   <SelectContent>
                     {painPoints.map((point) => (
