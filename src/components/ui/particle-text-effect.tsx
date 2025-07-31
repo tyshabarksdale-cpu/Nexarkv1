@@ -380,14 +380,14 @@ export function ParticleTextEffect({ words = DEFAULT_WORDS }: ParticleTextEffect
   }, [words, hasMounted])
 
   if (!hasMounted) {
-    return <div className="flex flex-col items-center justify-center min-h-[50vh] md:min-h-screen bg-black p-4" />
+    return <div className="flex flex-col items-center justify-center min-h-[50vh] md:min-h-screen bg-black px-2 py-4" />
   }
 
   return (
-    <div className="flex flex-col items-center justify-center min-h-[50vh] md:min-h-screen bg-black p-4">
+    <div className="flex flex-col items-center justify-center min-h-[50vh] md:min-h-screen bg-black px-2 py-4">
       <canvas
         ref={canvasRef}
-        className="rounded-lg shadow-2xl"
+        className="rounded-lg"
         style={{ maxWidth: "100%", height: "auto" }}
       />
       <div className="mt-4 text-white text-sm text-center max-w-md">
