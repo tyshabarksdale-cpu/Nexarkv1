@@ -1,10 +1,12 @@
 
+
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { ParticleTextEffect } from "@/components/ui/particle-text-effect";
 import Link from "next/link";
 import { ArrowRight, ClipboardCheck, Lightbulb } from "lucide-react";
 import { ButtonCta } from "@/components/ui/button-shiny";
+import { SolutionFinder } from "@/components/solution-finder";
 
 const services = [
   {
@@ -26,6 +28,8 @@ export default function Home() {
     <div className="flex flex-col min-h-screen">
       <main className="flex-grow">
         <ParticleTextEffect words={["Hello", "Welcome", "To", "Nexark"]} />
+
+        <SolutionFinder />
 
         <section id="services" className="py-10 md:py-14 bg-card">
           <div className="container mx-auto px-4">
