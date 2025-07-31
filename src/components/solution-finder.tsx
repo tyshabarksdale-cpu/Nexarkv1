@@ -16,14 +16,19 @@ const solutionsData = {
   teacher: {
     painPoints: [
       {
-        value: "grading",
-        label: "Time-consuming grading",
-        solution: "Automated AI grading assistant to provide instant feedback on assignments, saving hours of manual work.",
+        value: "managing-time",
+        label: "Managing Classroom Time",
+        solution: "Our automated lesson planner helps organize your schedule efficiently.",
       },
       {
-        value: "personalization",
-        label: "Lack of personalized learning",
-        solution: "AI-powered platform that adapts to each student's pace, offering tailored exercises and content.",
+        value: "engaging-students",
+        label: "Engaging Students",
+        solution: "We provide interactive digital tools to capture student attention.",
+      },
+      {
+        value: "parent-communication",
+        label: "Parent Communication",
+        solution: "Use our streamlined portal for easy parent-teacher communication.",
       },
     ],
   },
@@ -31,27 +36,37 @@ const solutionsData = {
     painPoints: [
       {
         value: "debugging",
-        label: "Repetitive debugging",
-        solution: "An intelligent code analysis tool that identifies potential bugs and suggests fixes before they become problems.",
+        label: "Debugging Code",
+        solution: "Our AI-powered debugger identifies errors 50% faster.",
       },
       {
-        value: "documentation",
-        label: "Tedious documentation writing",
-        solution: "AI that automatically generates clear and comprehensive documentation from your codebase.",
+        value: "keeping-up",
+        label: "Keeping Up with Tech",
+        solution: "Subscribe to our weekly digest on emerging technologies.",
+      },
+      {
+        value: "project-management",
+        label: "Project Management",
+        solution: "Our platform integrates with Git to track progress and deadlines seamlessly.",
       },
     ],
   },
   marketer: {
     painPoints: [
       {
-        value: "content",
-        label: "Struggling with content creation",
-        solution: "A generative AI that helps brainstorm ideas, write copy, and create images for your marketing campaigns.",
+        value: "generating-leads",
+        label: "Generating Leads",
+        solution: "Our analytics tool identifies high-quality lead sources.",
       },
       {
-        value: "analytics",
-        label: "Analyzing campaign data",
-        solution: "An AI-driven dashboard that turns complex data into actionable insights and predictive analytics.",
+        value: "measuring-roi",
+        label: "Measuring ROI",
+        solution: "We provide a custom dashboard to track campaign return on investment.",
+      },
+      {
+        value: "content-creation",
+        label: "Content Creation",
+        solution: "Use our AI writer to generate blog posts and social media content.",
       },
     ],
   },
