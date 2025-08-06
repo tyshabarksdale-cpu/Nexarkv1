@@ -16,7 +16,7 @@ const phases = [
   {
     phase: 2,
     title: "System Design & Validation",
-    description: "We create a clear, actionable blueprint for your AI systems, mapping workflows and designing the architecture that will drive your success.",
+    description: "We translate your AI vision into a powerful blueprint, designing the essential architecture and workflows to achieve your goals.",
     icon: <Bot className="h-8 w-8 text-primary" />,
   },
   {
