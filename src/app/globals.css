@@ -139,11 +139,4 @@
   .industry-selector-container::-webkit-scrollbar-thumb:hover {
     background: hsl(var(--primary));
   }
-
-  @media (max-width: 768px) {
-    [data-glow]::before,
-    [data-glow]::after {
-      background-attachment: scroll;
-    }
-  }
 }
