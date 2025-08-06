@@ -15,8 +15,8 @@ const phases = [
   },
   {
     phase: 2,
-    title: "Proof of Concept (PoC)",
-    description: "We build a small-scale prototype to validate the chosen AI solution, test assumptions, and demonstrate its potential value.",
+    title: "System Design & Validation",
+    description: "We create a clear, actionable blueprint for your AI systems, mapping workflows and designing the architecture that will drive your success.",
     icon: <Bot className="h-8 w-8 text-primary" />,
   },
   {
