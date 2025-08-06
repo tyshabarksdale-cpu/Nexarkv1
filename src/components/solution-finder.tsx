@@ -12,110 +12,95 @@ import { cn } from "@/lib/utils";
 
 const solutionsData = {
   lifeCoach: {
-    title: "Life Coach / Influencer",
-    icon: "📣",
-    solutions: [
-      {
-        title: "Automate Scheduling",
-        description:
-          "We build a 'Zero-Admin' Client Management System to automate everything from scheduling and invoicing to contract signing, creating a seamless client experience.",
-      },
-      {
-        title: "Repurpose Content",
-        description:
-          "Our Al Content Repurposing Engine turns one piece of your core content into a month's worth of social media posts and ideas, saving you from burnout.",
-      },
-      {
-        title: "Generate Leads 24/7",
-        description:
-          "We design an Automated Client Acquisition Funnel that creates a predictable stream of leads 24/7, nurturing prospects so you can focus on coaching.",
-      },
-    ],
+      title: "Life Coach & Influencer",
+      icon: "📣",
+      solutions: [
+          {
+              title: "Automated Client Funnel",
+              description: "Automatically capture and nurture leads to fill your client pipeline."
+          },
+          {
+              title: "'Zero-Admin' Client Management",
+              description: "Automate your scheduling, contracts, and invoicing to save hours every week."
+          },
+          {
+              title: "AI Content Co-Pilot",
+              description: "Turn one core idea into an entire month's worth of social media content."
+          }
+      ]
   },
   landscaping: {
-    title: "Landscaping Company",
-    icon: "🌳",
-    solutions: [
-      {
-        title: "Optimize Routes",
-        description:
-          "We implement an Al-Powered Route Optimization system that acts like a perfect dispatcher, creating the most efficient daily routes to fit in more jobs per day.",
-      },
-      {
-        title: "Track Job Profitability",
-        description:
-          "We build a Real-Time Job Costing platform using mobile apps for your crew to track time and materials, so you can see instantly which jobs are profitable.",
-      },
-      {
-        title: "Close High-Value Projects",
-        description:
-          "We equip your sales team with Al-powered design tools that can generate a stunning landscape mockup of a client's yard in minutes, helping you close more deals.",
-      },
-    ],
+      title: "Landscaping Company",
+      icon: "🌳",
+      solutions: [
+          {
+              title: "AI-Powered Route Optimization",
+              description: "Create smarter routes to cut fuel costs and complete more jobs daily."
+          },
+          {
+              title: "Real-Time Job Costing",
+              description: "Use a simple app to track job costs and know which clients are most profitable."
+          },
+          {
+              title: "AI-Powered Sales Tools",
+              description: "Generate stunning landscape design mockups in minutes to close bigger projects."
+          }
+      ]
   },
   localRetail: {
-    title: "Local Retail",
-    icon: "🛍️",
-    solutions: [
-      {
-        title: "Optimize Inventory",
-        description:
-          "We implement an Al-powered inventory system that analyzes sales data to prevent stockouts of bestsellers and flag dead stock, freeing up your cash.",
-      },
-      {
-        title: "Automate Local Marketing",
-        description:
-          "Our Automated Local Marketing Engine turns one-time buyers into loyal regulars by sending personalized offers, like 'Happy Birthday' discounts, automatically.",
-      },
-      {
-        title: "Streamline Back-Office Tasks",
-        description:
-          "We provide Al-Powered Back-Office Automation to handle financial data entry and reporting, plus use Al to generate social media content in minutes, not hours.",
-      },
-    ],
+      title: "Local Retail ('Mom & Pop')",
+      icon: "🛍️",
+      solutions: [
+          {
+              title: "AI-Powered Inventory Management",
+              description: "Prevent stockouts of bestsellers and clear out dead stock to free up your cash."
+          },
+          {
+              title: "Automated Local Marketing",
+              description: "Send automatic 'Happy Birthday' or 'We Miss You' offers to create loyal customers."
+          },
+          {
+              title: "Back-Office Automation",
+              description: "Automate bookkeeping and instantly generate content for social media and emails."
+          }
+      ]
   },
   yachtServices: {
-    title: "Yacht Services",
-    icon: "🛥️",
-    solutions: [
-      {
-        title: "Automate Charter Bookings",
-        description:
-          "We implement an Al-Powered Charter Booking Engine with a 24/7 chatbot to handle inquiries, provide instant pricing, and check availability, capturing leads even while you sleep.",
-      },
-      {
-        title: "Predict Mechanical Failures",
-        description:
-          "Our Predictive Maintenance Platform analyzes engine data to schedule service *before* a failure occurs, maximizing vessel uptime and enhancing safety.",
-      },
-      {
-        title: "Unify Crew Communication",
-        description:
-          "We replace chaotic text chains with a Unified Mobile Workforce App, centralizing all job info, notes, and photos into one platform for improved accuracy and profitability.",
-      },
-    ],
+      title: "Yacht Services",
+      icon: "🛥️",
+      solutions: [
+          {
+              title: "Smart Charter Management Hub",
+              description: "Use a 24/7 AI chatbot for bookings and automate charter agreements and payments."
+          },
+          {
+              title: "Predictive Maintenance Platform",
+              description: "Schedule service *before* critical failures occur to maximize vessel uptime and safety."
+          },
+          {
+              title: "Unified Mobile Crew Communication",
+              description: "Manage work orders, parts, and client updates from a single mobile app."
+          }
+      ]
   },
   consumerBrand: {
-    title: "Small Consumer Brand",
-    icon: "📦",
-    solutions: [
-      {
-        title: "Automate Content Creation",
-        description:
-          "We set up an Al-Powered Content Engine that learns your brand's voice and generates a week's worth of high-quality social media posts and emails in minutes.",
-      },
-      {
-        title: "Recover Abandoned Carts",
-        description:
-          "Our Automated Customer Journey system recovers 10-15% of abandoned carts using Al-driven email sequences and personalized product recommendations to re-engage customers.",
-      },
-      {
-        title: "Provide 24/7 Customer Service",
-        description:
-          "We implement an Al Customer Service Chatbot on your site to automate responses to up to 80% of common queries like 'Where is my order?', improving customer satisfaction instantly.",
-      },
-    ],
-  },
+      title: "Small Consumer Brand (DTC)",
+      icon: "📦",
+      solutions: [
+          {
+              title: "AI-Powered Content Engine",
+              description: "Generate on-brand social media posts and product descriptions in minutes."
+          },
+          {
+              title: "Automated E-commerce Journey",
+              description: "Automatically recover abandoned shopping carts with personalized follow-up emails."
+          },
+          {
+              title: "24/7 AI Customer Service",
+              description: "Deploy a chatbot on your website to instantly answer common customer questions."
+          }
+      ]
+  }
 };
 
 type IndustryKey = keyof typeof solutionsData;
