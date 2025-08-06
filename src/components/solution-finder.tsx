@@ -48,7 +48,7 @@ const solutionsData = {
       ]
   },
   localRetail: {
-      title: "Local Retail ('Mom & Pop')",
+      title: "Local Retail",
       icon: "🛍️",
       solutions: [
           {
