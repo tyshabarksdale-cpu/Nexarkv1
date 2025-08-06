@@ -1,3 +1,4 @@
+
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
@@ -119,6 +120,24 @@
   [data-glow] > [data-glow]::before {
     inset: -10px;
     border-width: 10px;
+  }
+
+  .industry-selector-container::-webkit-scrollbar {
+    height: 8px;
+  }
+
+  .industry-selector-container::-webkit-scrollbar-track {
+    background: hsl(var(--muted));
+    border-radius: 10px;
+  }
+
+  .industry-selector-container::-webkit-scrollbar-thumb {
+    background: hsl(var(--primary) / 0.5);
+    border-radius: 10px;
+  }
+
+  .industry-selector-container::-webkit-scrollbar-thumb:hover {
+    background: hsl(var(--primary));
   }
 
   @media (max-width: 768px) {
