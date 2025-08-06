@@ -4,8 +4,8 @@ import "./globals.css";
 import { Toaster } from "@/components/ui/toaster";
 import { Header } from "@/components/layout/header";
 import { Footer } from "@/components/layout/footer";
-import { Chatbot } from "@/components/chatbot";
 import { cn } from "@/lib/utils";
+import { ChatbotLoader } from "@/components/layout/chatbot-loader";
 
 const inter = Inter({
   subsets: ["latin"],
@@ -33,7 +33,7 @@ export default function RootLayout({
         <Header />
         <main>{children}</main>
         <Footer />
-        <Chatbot />
+        <ChatbotLoader />
         <Toaster />
       </body>
     </html>
