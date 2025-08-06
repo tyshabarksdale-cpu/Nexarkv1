@@ -84,7 +84,7 @@ const solutionsData = {
       ]
   },
   consumerBrand: {
-      title: "Small Consumer Brand (DTC)",
+      title: "Small Consumer Brand",
       icon: "📦",
       solutions: [
           {
