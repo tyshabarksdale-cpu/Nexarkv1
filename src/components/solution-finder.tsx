@@ -9,6 +9,7 @@ import {
   CardTitle,
 } from "@/components/ui/card";
 import { cn } from "@/lib/utils";
+import { Skeleton } from "./ui/skeleton";
 
 const solutionsData = {
   lifeCoach: {
@@ -126,6 +127,17 @@ export function SolutionFinder() {
               Select your industry to see how Nexark's practical AI can help you
               save time, reduce costs, and grow.
             </p>
+          </div>
+          <div className="flex overflow-x-auto pb-4 mb-12 industry-selector-container">
+            <div className="flex space-x-2 px-4 sm:px-0">
+                <Skeleton className="h-12 w-48 rounded-full" />
+                <Skeleton className="h-12 w-48 rounded-full" />
+                <Skeleton className="h-12 w-48 rounded-full" />
+            </div>
+          </div>
+          <div className="md:col-span-3 text-center bg-card p-12 rounded-lg">
+              <h3 className="font-headline text-2xl font-bold">Select an Industry Above</h3>
+              <p className="text-muted-foreground mt-2">Your tailored AI solutions will be displayed here.</p>
           </div>
         </div>
       </section>
