@@ -1,3 +1,4 @@
+
 "use client"
 
 import * as React from "react"
@@ -118,7 +119,7 @@ const FormControl = React.forwardRef<
           ? `${formDescriptionId}`
           : `${formDescriptionId} ${formMessageId}`
       }
-      aria-invalid={!!error}
+      aria-invalid={!!error ? "true" : "false"}
       {...props}
     />
   )
