@@ -9,8 +9,6 @@ import {
   CardTitle,
 } from "@/components/ui/card";
 import { cn } from "@/lib/utils";
-import { Skeleton } from "./ui/skeleton";
-import Link from "next/link";
 import { ButtonCta } from "./ui/button-shiny";
 
 const solutionsData = {
@@ -111,40 +109,6 @@ type IndustryKey = keyof typeof solutionsData;
 export function SolutionFinder() {
   const [selectedIndustry, setSelectedIndustry] =
     React.useState<IndustryKey | null>(null);
-  const [isMounted, setIsMounted] = React.useState(false);
-
-  React.useEffect(() => {
-    setIsMounted(true);
-  }, []);
-
-  if (!isMounted) {
-    return (
-      <section className="bg-background py-20 md:pb-28">
-        <div className="container mx-auto px-4">
-          <div className="text-center mb-12">
-            <h2 className="font-headline text-3xl md:text-4xl font-bold">
-              Solutions for Your Industry
-            </h2>
-            <p className="text-lg text-muted-foreground mt-2 max-w-3xl mx-auto">
-              Select your industry to see how Nexark's practical AI can help you
-              save time, reduce costs, and grow.
-            </p>
-          </div>
-          <div className="flex overflow-x-auto pb-4 mb-12 industry-selector-container">
-            <div className="flex space-x-2 px-4 sm:px-0">
-                <Skeleton className="h-12 w-48 rounded-full" />
-                <Skeleton className="h-12 w-48 rounded-full" />
-                <Skeleton className="h-12 w-48 rounded-full" />
-            </div>
-          </div>
-          <div className="md:col-span-3 text-center bg-card p-12 rounded-lg">
-              <h3 className="font-headline text-2xl font-bold">Select an Industry Above</h3>
-              <p className="text-muted-foreground mt-2">Your tailored AI solutions will be displayed here.</p>
-          </div>
-        </div>
-      </section>
-    );
-  }
 
   const solutions = selectedIndustry
     ? solutionsData[selectedIndustry].solutions
