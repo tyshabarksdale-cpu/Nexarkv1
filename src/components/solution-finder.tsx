@@ -208,7 +208,7 @@ export function SolutionFinder() {
         </div>
         <div className="mt-16 text-center">
           <a href="https://calendly.com/your-link" target="_blank" rel="noopener noreferrer">
-            <ButtonCta label="Book a Free Consultation" />
+            <ButtonCta label="Book a Free Discovery Call" />
           </a>
         </div>
       </div>
