@@ -55,9 +55,11 @@ export default function FourPhaseModelPage() {
             <p className="text-lg text-muted-foreground">
               From idea to impact, our proven 4-phase methodology ensures your AI projects are delivered on time, within budget, and with measurable results. We turn complex AI ambitions into tangible business outcomes.
             </p>
-            <Link href="/contact">
-              <ButtonCta label="Discuss Your Project" />
-            </Link>
+            <div className="pt-2">
+              <Link href="/contact">
+                <ButtonCta label="Discuss Your Project" />
+              </Link>
+            </div>
           </div>
         </div>
       </section>
