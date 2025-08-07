@@ -10,6 +10,8 @@ import {
 } from "@/components/ui/card";
 import { cn } from "@/lib/utils";
 import { Skeleton } from "./ui/skeleton";
+import Link from "next/link";
+import { ButtonCta } from "./ui/button-shiny";
 
 const solutionsData = {
   lifeCoach: {
@@ -203,6 +205,11 @@ export function SolutionFinder() {
                     <p className="text-muted-foreground mt-2">Your tailored AI solutions will be displayed here.</p>
                 </div>
             )}
+        </div>
+        <div className="mt-16 text-center">
+          <Link href="/contact">
+            <ButtonCta label="Book a Free Consultation" />
+          </Link>
         </div>
       </div>
     </section>
