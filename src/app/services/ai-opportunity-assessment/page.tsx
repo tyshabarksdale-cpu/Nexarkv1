@@ -49,9 +49,11 @@ export default function AIOpportunityAssessmentPage() {
             <p className="text-lg text-muted-foreground">
               Uncover the hidden potential within your business. Our AI Opportunity Assessment provides a clear, strategic path to leveraging AI for maximum impact and competitive advantage.
             </p>
-            <Link href="/contact">
-              <ButtonCta label="Start Your Assessment" />
-            </Link>
+            <div className="pt-2">
+              <Link href="/contact">
+                <ButtonCta label="Start Your Assessment" />
+              </Link>
+            </div>
           </div>
           <div>
             <Image
