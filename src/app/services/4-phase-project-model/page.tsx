@@ -105,9 +105,9 @@ export default function FourPhaseModelPage() {
               Let our structured process guide you from concept to a fully deployed AI solution.
             </p>
             <div className="mt-8">
-              <Link href="/contact">
+              <a href="https://calendly.com/your-link" target="_blank" rel="noopener noreferrer">
                 <ButtonCta label="Schedule a Discovery Call" />
-              </Link>
+              </a>
             </div>
           </div>
       </section>
