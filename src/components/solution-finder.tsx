@@ -119,7 +119,7 @@ export function SolutionFinder() {
 
   if (!isMounted) {
     return (
-      <section className="bg-background py-20 md:py-28">
+      <section className="bg-background py-20 md:pb-28">
         <div className="container mx-auto px-4">
           <div className="text-center mb-12">
             <h2 className="font-headline text-3xl md:text-4xl font-bold">
@@ -151,7 +151,7 @@ export function SolutionFinder() {
     : [];
 
   return (
-    <section className="bg-background py-20 md:py-28">
+    <section className="bg-background pt-20 pb-10 md:pt-28 md:pb-14">
       <div className="container mx-auto px-4">
         <div className="text-center mb-12">
           <h2 className="font-headline text-3xl md:text-4xl font-bold">
