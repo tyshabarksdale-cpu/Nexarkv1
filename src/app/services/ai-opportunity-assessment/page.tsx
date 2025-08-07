@@ -108,7 +108,7 @@ export default function AIOpportunityAssessmentPage() {
             </div>
             <div className="bg-card p-8 rounded-lg">
                 <h3 className="font-headline text-2xl font-bold mb-4 text-center">Ready to Find Your AI Advantage?</h3>
-                <p className="text-muted-foreground mb-6">
+                <p className="text-muted-foreground mb-6 text-center">
                     Our assessment is the first step towards transforming your business with AI. Let's build your future, together.
                 </p>
                 <Link href="/contact" className="w-full">
