@@ -3,6 +3,7 @@
 
 import { useEffect, useRef, useState } from "react"
 import { useIsMobile } from "@/hooks/use-mobile"
+import { Skeleton } from "./skeleton"
 
 interface Vector2D {
   x: number
@@ -380,7 +381,11 @@ export function ParticleTextEffect({ words = DEFAULT_WORDS }: ParticleTextEffect
   }, [words, hasMounted])
 
   if (!hasMounted) {
-    return <div className="flex flex-col items-center justify-center min-h-[50vh] md:min-h-screen bg-black px-2 py-4" />
+    return (
+      <div className="flex flex-col items-center justify-center pt-4 bg-black px-2">
+        <Skeleton className="w-[1000px] h-[500px] max-w-full rounded-lg" />
+      </div>
+    );
   }
 
   return (
@@ -393,8 +398,3 @@ export function ParticleTextEffect({ words = DEFAULT_WORDS }: ParticleTextEffect
     </div>
   )
 }
-    
-
-    
-
-    
