@@ -111,9 +111,9 @@ export default function AIOpportunityAssessmentPage() {
                 <p className="text-muted-foreground mb-6 text-center">
                     Our assessment is the first step towards transforming your business with AI. Let's build your future, together.
                 </p>
-                <Link href="/contact" className="w-full">
+                <a href="https://calendly.com/your-link" target="_blank" rel="noopener noreferrer" className="w-full">
                     <ButtonCta label="Book a Free Discovery Call" className="w-full" />
-                </Link>
+                </a>
             </div>
           </div>
         </div>
