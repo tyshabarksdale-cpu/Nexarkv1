@@ -12,7 +12,7 @@ const blogPosts = [
     excerpt: 'Artificial intelligence is evolving at an unprecedented pace. From generative AI to advancements in machine learning, here are the top trends that will shape industries this year.',
     image: 'https://firebasestorage.googleapis.com/v0/b/nexarkv1.firebasestorage.app/o/Ai%20Trends.jpg?alt=media&token=884b9fca-126f-4ce7-b51e-835caee862e6',
     dataAiHint: 'abstract technology',
-    date: 'July 26, 2024'
+    date: 'July 26, 2025'
   },
   {
     slug: 'demystifying-llms',
@@ -20,7 +20,7 @@ const blogPosts = [
     excerpt: 'What are Large Language Models and how do they work? This post breaks down the core concepts behind the technology powering tools like ChatGPT.',
     image: 'https://firebasestorage.googleapis.com/v0/b/nexarkv1.firebasestorage.app/o/LLM.jpg?alt=media&token=5dc19cee-aee7-467b-9f09-519d61a6e71a',
     dataAiHint: 'network brain',
-    date: 'July 22, 2024'
+    date: 'July 22, 2025'
   },
     {
     slug: 'ai-for-smbs',
@@ -28,7 +28,7 @@ const blogPosts = [
     excerpt: 'You don\'t need to be a tech giant to benefit from AI. Discover practical ways small and medium-sized businesses can use artificial intelligence to boost their bottom line.',
     image: 'https://firebasestorage.googleapis.com/v0/b/nexarkv1.firebasestorage.app/o/Grow%20Business%20with%20Ai.jpg?alt=media&token=419c90c1-db75-411b-9970-5b31e30e8b2f',
     dataAiHint: 'small business growth',
-    date: 'July 18, 2024'
+    date: 'July 18, 2025'
   }
 ];
 

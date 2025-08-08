@@ -9,8 +9,7 @@ import { ArrowLeft } from "lucide-react";
 const blogPosts: { [key: string]: any } = {
   'ai-in-2024': {
     title: 'The Top 5 AI Trends to Watch in 2024',
-    date: 'July 26, 2024',
-    author: { name: 'Alex Johnson', title: 'AI Strategist', avatar: 'AJ' },
+    date: 'July 26, 2025',
     image: 'https://firebasestorage.googleapis.com/v0/b/nexarkv1.firebasestorage.app/o/Ai%20Trends.jpg?alt=media&token=884b9fca-126f-4ce7-b51e-835caee862e6',
     dataAiHint: 'abstract technology',
     content: `
@@ -30,8 +29,7 @@ const blogPosts: { [key: string]: any } = {
   },
   'demystifying-llms': {
     title: 'Demystifying Large Language Models (LLMs)',
-    date: 'July 22, 2024',
-    author: { name: 'Dr. Evelyn Reed', title: 'Lead ML Engineer', avatar: 'ER' },
+    date: 'July 22, 2025',
     image: 'https://firebasestorage.googleapis.com/v0/b/nexarkv1.firebasestorage.app/o/LLM.jpg?alt=media&token=5dc19cee-aee7-467b-9f09-519d61a6e71a',
     dataAiHint: 'network brain',
     content: `
@@ -47,8 +45,7 @@ const blogPosts: { [key: string]: any } = {
   },
   'ai-for-smbs': {
     title: 'How Small Businesses Can Leverage AI for Growth',
-    date: 'July 18, 2024',
-    author: { name: 'Mark Chen', title: 'Business Development', avatar: 'MC' },
+    date: 'July 18, 2025',
     image: 'https://firebasestorage.googleapis.com/v0/b/nexarkv1.firebasestorage.app/o/Grow%20Business%20with%20Ai.jpg?alt=media&token=419c90c1-db75-411b-9970-5b31e30e8b2f',
     dataAiHint: 'small business growth',
     content: `
@@ -90,14 +87,8 @@ export default function BlogPostPage({ params }: { params: { slug: string } }) {
             
             <h1 className="font-headline text-4xl md:text-5xl font-bold mb-4">{post.title}</h1>
             
-            <div className="flex items-center gap-4 mb-8 text-muted-foreground">
-              <Avatar>
-                <AvatarFallback>{post.author.avatar}</AvatarFallback>
-              </Avatar>
-              <div>
-                <p className="font-semibold">{post.author.name}</p>
+            <div className="mb-8 text-muted-foreground">
                 <p className="text-sm">{post.date}</p>
-              </div>
             </div>
 
             <Image
