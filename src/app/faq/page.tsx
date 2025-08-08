@@ -25,7 +25,7 @@ const faqs = [
     },
     {
         question: "How long does an AI project typically take?",
-        answer: "The timeline for an AI project varies depending on its complexity and scope. A Proof of Concept can take a few weeks, while a full-scale implementation might take several months. We provide a detailed timeline after the initial Discovery phase."
+        answer: "The timeline for an AI project varies depending on its complexity and scope. A System Design can take a few weeks, while a full-scale implementation might take several months. We provide a detailed timeline after the initial Discovery phase."
     },
     {
         question: "How do I get started with Nexark?",
