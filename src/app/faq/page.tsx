@@ -17,7 +17,7 @@ const faqs = [
     },
     {
         question: "How does the 4-Phase Project Model work?",
-        answer: "Our 4-Phase Project Model (Discovery, Proof of Concept, Implementation, and Optimization) provides a structured path from idea to a fully functional AI solution. This methodology minimizes risk, ensures transparency, and maximizes your return on investment."
+        answer: "Our 4-Phase Project Model (Discovery, System Design, Implementation, and Optimization) provides a structured path from idea to a fully functional AI solution. This methodology minimizes risk, ensures transparency, and maximizes your return on investment."
     },
     {
         question: "What kind of businesses do you work with?",
