@@ -92,7 +92,7 @@ export default function AIOpportunityAssessmentPage() {
         </div>
       </section>
 
-      <section className="bg-background py-20 md:py-28">
+      <section className="bg-background py-10 md:py-14">
         <div className="container mx-auto px-4">
           <div className="max-w-4xl mx-auto grid md:grid-cols-2 gap-12 items-center">
             <div>
