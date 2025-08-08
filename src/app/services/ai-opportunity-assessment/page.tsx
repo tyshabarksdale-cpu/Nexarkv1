@@ -57,7 +57,7 @@ export default function AIOpportunityAssessmentPage() {
           </div>
           <div>
             <Image
-              src="https://placehold.co/600x450.png"
+              src="https://firebasestorage.googleapis.com/v0/b/nexarkv1.firebasestorage.app/o/Ai%20opportunity%20assessment.jpg?alt=media&token=3a8d024e-2f1e-4e77-a388-a22028092232"
               data-ai-hint="business meeting"
               alt="Team collaborating on a project"
               width={600}
