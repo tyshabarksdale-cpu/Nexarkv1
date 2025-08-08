@@ -7,13 +7,13 @@ import { ArrowLeft } from "lucide-react";
 
 // Placeholder data - in a real app, you'd fetch this based on the slug
 const blogPosts: { [key: string]: any } = {
-  'ai-in-2024': {
-    title: 'The Top 5 AI Trends to Watch in 2024',
+  'ai-in-2025': {
+    title: 'The Top 5 AI Trends to Watch in 2025',
     date: 'July 26, 2025',
     image: 'https://firebasestorage.googleapis.com/v0/b/nexarkv1.firebasestorage.app/o/Ai%20Trends.jpg?alt=media&token=884b9fca-126f-4ce7-b51e-835caee862e6',
     dataAiHint: 'abstract technology',
     content: `
-      <p>The year 2024 is proving to be another landmark year for Artificial Intelligence. The pace of innovation is relentless, and businesses that fail to keep up risk being left behind. In this post, we'll explore five of the most significant AI trends that are shaping industries and creating new opportunities.</p>
+      <p>The year 2025 is proving to be another landmark year for Artificial Intelligence. The pace of innovation is relentless, and businesses that fail to keep up risk being left behind. In this post, we'll explore five of the most significant AI trends that are shaping industries and creating new opportunities.</p>
       <h3 class="font-headline text-2xl font-bold mt-8 mb-4">1. The Rise of Multimodal AI</h3>
       <p>We're moving beyond text-based interactions. Multimodal AI systems can understand and generate content across various formats, including text, images, audio, and video. This opens up a world of possibilities for more natural human-computer interaction, enhanced data analysis, and creative content generation. Imagine an AI that can watch a product demo video and automatically write a technical manual for it.</p>
       <h3 class="font-headline text-2xl font-bold mt-8 mb-4">2. Generative AI Gets Specialized</h3>
