@@ -10,7 +10,7 @@ const blogPosts = [
     slug: 'ai-in-2024',
     title: 'The Top 5 AI Trends to Watch in 2024',
     excerpt: 'Artificial intelligence is evolving at an unprecedented pace. From generative AI to advancements in machine learning, here are the top trends that will shape industries this year.',
-    image: 'https://placehold.co/600x400.png',
+    image: 'https://firebasestorage.googleapis.com/v0/b/nexarkv1.firebasestorage.app/o/Ai%20Trends.jpg?alt=media&token=884b9fca-126f-4ce7-b51e-835caee862e6',
     dataAiHint: 'abstract technology',
     date: 'July 26, 2024'
   },

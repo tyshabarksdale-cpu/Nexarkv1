@@ -10,7 +10,7 @@ const blogPosts: { [key: string]: any } = {
     title: 'The Top 5 AI Trends to Watch in 2024',
     date: 'July 26, 2024',
     author: { name: 'Alex Johnson', title: 'AI Strategist', avatar: 'AJ' },
-    image: 'https://placehold.co/1200x600.png',
+    image: 'https://firebasestorage.googleapis.com/v0/b/nexarkv1.firebasestorage.app/o/Ai%20Trends.jpg?alt=media&token=884b9fca-126f-4ce7-b51e-835caee862e6',
     dataAiHint: 'abstract technology',
     content: `
       <p>The year 2024 is proving to be another landmark year for Artificial Intelligence. The pace of innovation is relentless, and businesses that fail to keep up risk being left behind. In this post, we'll explore five of the most significant AI trends that are shaping industries and creating new opportunities.</p>
