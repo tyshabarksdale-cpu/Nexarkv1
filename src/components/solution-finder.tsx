@@ -171,9 +171,6 @@ export function SolutionFinder() {
             )}
         </div>
         <div className="mt-16 text-center">
-            <p className="text-lg text-muted-foreground mb-4 max-w-2xl mx-auto">
-                Schedule a complimentary discovery call with our experts today.
-            </p>
           <a href="https://calendly.com/your-link" target="_blank" rel="noopener noreferrer">
             <ButtonCta label="Book a Free Discovery Call" />
           </a>
