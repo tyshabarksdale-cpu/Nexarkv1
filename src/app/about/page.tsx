@@ -37,8 +37,8 @@ export default function AboutPage() {
       </section>
 
       <section className="bg-card py-20 md:py-28">
-        <div className="container mx-auto px-4 grid md:grid-cols-2 gap-16 items-center">
-            <div>
+        <div className="container mx-auto px-4 flex flex-col items-center text-center">
+            <div className="mb-12">
                 <Image 
                     src="https://placehold.co/600x450.png"
                     data-ai-hint="team collaboration"
@@ -48,8 +48,8 @@ export default function AboutPage() {
                     className="rounded-lg shadow-xl"
                 />
             </div>
-            <div className="space-y-6">
-                <div className="flex items-center gap-4">
+            <div className="space-y-6 max-w-3xl">
+                <div className="flex items-center justify-center gap-4">
                     <Mountain className="h-8 w-8 text-primary" />
                     <h2 className="font-headline text-3xl font-bold">Our Mission</h2>
                 </div>
