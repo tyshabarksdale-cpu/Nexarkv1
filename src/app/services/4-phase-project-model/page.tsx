@@ -40,7 +40,7 @@ export default function FourPhaseModelPage() {
         <div className="container mx-auto px-4 grid md:grid-cols-2 gap-12 items-center">
           <div>
             <Image
-              src="https://firebasestorage.googleapis.com/v0/b/nexarkv1.firebasestorage.app/o/4%20phase%20model.PNG?alt=media&token=1207d868-0d76-47a8-80d7-3a70666dc14d"
+              src="https://firebasestorage.googleapis.com/v0/b/nexarkv1.firebasestorage.app/o/4%20phase%20model.jpg?alt=media&token=ce2a8f0e-b786-456b-a61e-0ad0328f6a6a"
               data-ai-hint="team working"
               alt="A team planning a project on a whiteboard"
               width={600}
