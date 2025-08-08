@@ -1,3 +1,4 @@
+
 import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar";
 import { Button } from "@/components/ui/button";
 import Image from "next/image";
@@ -48,8 +49,8 @@ const blogPosts: { [key: string]: any } = {
     title: 'How Small Businesses Can Leverage AI for Growth',
     date: 'July 18, 2024',
     author: { name: 'Mark Chen', title: 'Business Development', avatar: 'MC' },
-    image: 'https://placehold.co/1200x600.png',
-    dataAiHint: 'small business',
+    image: 'https://firebasestorage.googleapis.com/v0/b/nexarkv1.firebasestorage.app/o/Grow%20Business%20with%20Ai.jpg?alt=media&token=419c90c1-db75-411b-9970-5b31e30e8b2f',
+    dataAiHint: 'small business growth',
     content: `
         <p>Artificial Intelligence isn't just for tech behemoths with billion-dollar budgets. Today, AI tools and platforms are more accessible than ever, offering small and medium-sized businesses (SMBs) powerful capabilities to enhance operations, improve customer engagement, and drive growth.</p>
         <h3 class="font-headline text-2xl font-bold mt-8 mb-4">1. Supercharge Your Customer Service</h3>
