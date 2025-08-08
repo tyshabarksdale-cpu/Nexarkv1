@@ -18,7 +18,7 @@ const blogPosts = [
     slug: 'demystifying-llms',
     title: 'Demystifying Large Language Models (LLMs)',
     excerpt: 'What are Large Language Models and how do they work? This post breaks down the core concepts behind the technology powering tools like ChatGPT.',
-    image: 'https://placehold.co/600x400.png',
+    image: 'https://firebasestorage.googleapis.com/v0/b/nexarkv1.firebasestorage.app/o/LLM.jpg?alt=media&token=5dc19cee-aee7-467b-9f09-519d61a6e71a',
     dataAiHint: 'network brain',
     date: 'July 22, 2024'
   },

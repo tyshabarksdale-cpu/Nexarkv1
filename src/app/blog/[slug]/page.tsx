@@ -31,7 +31,7 @@ const blogPosts: { [key: string]: any } = {
     title: 'Demystifying Large Language Models (LLMs)',
     date: 'July 22, 2024',
     author: { name: 'Dr. Evelyn Reed', title: 'Lead ML Engineer', avatar: 'ER' },
-    image: 'https://placehold.co/1200x600.png',
+    image: 'https://firebasestorage.googleapis.com/v0/b/nexarkv1.firebasestorage.app/o/LLM.jpg?alt=media&token=5dc19cee-aee7-467b-9f09-519d61a6e71a',
     dataAiHint: 'network brain',
     content: `
         <p>Large Language Models, or LLMs, are the technology behind the AI revolution that has captured global attention. But what are they, really? At its core, an LLM is a type of artificial intelligence model trained on vast amounts of text data to understand and generate human-like language.</p>
