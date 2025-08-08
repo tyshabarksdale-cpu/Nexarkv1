@@ -101,7 +101,61 @@ const solutionsData = {
               description: "Deploy a chatbot on your website to instantly answer common customer questions."
           }
       ]
-  }
+    },
+    lawFirm: {
+        title: "Law Firm",
+        icon: "⚖️",
+        solutions: [
+            {
+                title: "AI-Powered Document Review",
+                description: "Analyze thousands of legal documents for e-discovery in a fraction of the time."
+            },
+            {
+                title: "Intelligent Legal Research",
+                description: "Leverage AI assistants to find relevant case law and legal precedents instantly."
+            },
+            {
+                title: "Automated Case Management",
+                description: "Streamline client intake, scheduling, and billing to reduce non-billable hours."
+            }
+        ]
+    },
+    itDepartment: {
+        title: "IT Department",
+        icon: "💻",
+        solutions: [
+            {
+                title: "AI Helpdesk Triage",
+                description: "Automate IT ticket categorization and resolve common issues with an AI-powered chatbot."
+            },
+            {
+                title: "Automated System Monitoring",
+                description: "Use AI to monitor system health 24/7, predict failures, and automate alert responses."
+            },
+            {
+                title: "Zero-Touch User Provisioning",
+                description: "Automatically set up new user accounts and permissions across all required systems."
+            }
+        ]
+    },
+    administrative: {
+        title: "Administrative",
+        icon: "📎",
+        solutions: [
+            {
+                title: "Intelligent Document Processing",
+                description: "Use AI to automatically extract data from invoices and forms, eliminating manual data entry."
+            },
+            {
+                title: "AI Meeting Scheduler",
+                description: "Deploy an AI assistant to find available times and book meetings across multiple calendars."
+            },
+            {
+                title: "Automated Report Generation",
+                description: "Automatically pull data from various sources to compile and distribute weekly or monthly reports."
+            }
+        ]
+    },
 };
 
 type IndustryKey = keyof typeof solutionsData;
