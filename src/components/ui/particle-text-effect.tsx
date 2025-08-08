@@ -2,7 +2,6 @@
 "use client"
 
 import { useEffect, useRef, useState } from "react"
-import { useIsMobile } from "@/hooks/use-mobile"
 import { Skeleton } from "./skeleton"
 
 interface Vector2D {
