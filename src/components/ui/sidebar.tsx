@@ -184,7 +184,7 @@ const Sidebar = React.forwardRef<
     }, []);
 
 
-    if (!isMounted) {
+    if (!isMounted || isMobile === undefined) {
       return null;
     }
 
@@ -772,5 +772,7 @@ export {
   SidebarTrigger,
   useSidebar,
 }
+
+    
 
     
