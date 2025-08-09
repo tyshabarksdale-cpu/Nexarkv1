@@ -31,7 +31,7 @@ export default function ContactPage() {
                   <div className="space-y-4 text-muted-foreground">
                       <div className="flex items-center gap-4">
                           <Mail className="h-6 w-6 text-primary" />
-                          <span>contact@nexark.ai</span>
+                          <span>sbarksdale@nexark.ai</span>
                       </div>
                       <div className="flex items-center gap-4">
                           <Phone className="h-6 w-6 text-primary" />
