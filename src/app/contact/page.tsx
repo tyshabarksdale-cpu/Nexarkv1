@@ -53,11 +53,11 @@ export default function ContactPage() {
                   </a>
                   <div className="mt-8">
                     <Image
-                      src="https://placehold.co/600x400.png"
-                      alt="Placeholder"
+                      src="https://firebasestorage.googleapis.com/v0/b/nexarkv1.firebasestorage.app/o/Easy%20button.jpg?alt=media&token=b67571d8-5744-4993-9e29-df9dfb0ce9f0"
+                      alt="Easy button"
                       width={600}
                       height={400}
-                      data-ai-hint="placeholder image"
+                      data-ai-hint="easy button"
                       className="mx-auto rounded-lg"
                     />
                   </div>
