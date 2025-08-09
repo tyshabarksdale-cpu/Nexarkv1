@@ -52,16 +52,6 @@ export default function ContactPage() {
                     <ButtonCta label="Book Now" />
                   </a>
               </div>
-              <div>
-                <Image
-                  src="https://placehold.co/600x400.png"
-                  data-ai-hint="office map"
-                  alt="Map to office location"
-                  width={600}
-                  height={400}
-                  className="rounded-lg"
-                />
-              </div>
             </div>
           </div>
         </div>
