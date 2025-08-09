@@ -57,6 +57,7 @@ export function Chatbot() {
             const botMessage: Message = { role: 'bot', content: response.response };
             setMessages(prev => [...prev, botMessage]);
         } catch (error) {
+            console.error('Chatbot error:', error);
             const errorMessage: Message = { role: 'bot', content: 'Sorry, I am having trouble connecting. Please try again later.' };
             setMessages(prev => [...prev, errorMessage]);
         }
