@@ -185,20 +185,6 @@ const Sidebar = React.forwardRef<
 
 
     if (!isMounted) {
-      if (collapsible === 'none') {
-        return (
-            <div
-                className={cn(
-                    "flex h-full w-[--sidebar-width] flex-col bg-sidebar text-sidebar-foreground",
-                    className
-                )}
-                ref={ref}
-                {...props}
-            >
-                {children}
-            </div>
-        )
-      }
       return null;
     }
 
@@ -786,3 +772,5 @@ export {
   SidebarTrigger,
   useSidebar,
 }
+
+    
