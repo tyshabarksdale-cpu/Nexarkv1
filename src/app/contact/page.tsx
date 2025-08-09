@@ -53,12 +53,12 @@ export default function ContactPage() {
                   </a>
                   <div className="mt-8">
                     <Image
-                      src="https://firebasestorage.googleapis.com/v0/b/nexarkv1.firebasestorage.app/o/Nexark.png?alt=media&token=00542cbe-b358-48b3-b0f7-e0c3d930a641"
-                      alt="Nexark Hexagon"
-                      width={400}
-                      height={346}
-                      data-ai-hint="company logo"
-                      className="mx-auto"
+                      src="https://placehold.co/600x400.png"
+                      alt="Placeholder"
+                      width={600}
+                      height={400}
+                      data-ai-hint="placeholder image"
+                      className="mx-auto rounded-lg"
                     />
                   </div>
               </div>
