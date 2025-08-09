@@ -60,7 +60,7 @@ export default function ContactPage() {
                       data-ai-hint="easy button"
                       className="mx-auto rounded-lg"
                     />
-                    <p className="font-headline text-center mt-4 text-lg text-muted-foreground font-bold">That was easy!</p>
+                    <p className="font-headline text-center mt-4 text-lg font-bold">That was easy!</p>
                   </div>
               </div>
             </div>
