@@ -51,6 +51,16 @@ export default function ContactPage() {
                   <a href="https://calendly.com/your-link" target="_blank" rel="noopener noreferrer">
                     <ButtonCta label="Book Now" />
                   </a>
+                  <div className="mt-8">
+                    <Image
+                      src="https://firebasestorage.googleapis.com/v0/b/nexarkv1.firebasestorage.app/o/Nexark.png?alt=media&token=00542cbe-b358-48b3-b0f7-e0c3d930a641"
+                      alt="Nexark Hexagon"
+                      width={400}
+                      height={346}
+                      data-ai-hint="company logo"
+                      className="mx-auto"
+                    />
+                  </div>
               </div>
             </div>
           </div>
