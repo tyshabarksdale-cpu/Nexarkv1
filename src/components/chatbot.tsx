@@ -22,11 +22,6 @@ export function Chatbot() {
   const [input, setInput] = useState("");
   const scrollAreaRef = useRef<HTMLDivElement>(null);
   const [isPending, startTransition] = useTransition();
-  const [isMounted, setIsMounted] = useState(false);
-
-  useEffect(() => {
-    setIsMounted(true);
-  }, []);
 
   useEffect(() => {
     if (isOpen && messages.length === 0) {
@@ -67,10 +62,6 @@ export function Chatbot() {
         }
     });
   };
-
-  if (!isMounted) {
-    return null;
-  }
 
   return (
     <>
