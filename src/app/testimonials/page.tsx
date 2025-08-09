@@ -1,9 +1,17 @@
 
+'use client';
+
 import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar";
 import { ButtonCta } from "@/components/ui/button-shiny";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
-import { GlowCard } from "@/components/ui/glow-card";
 import Link from "next/link";
+import dynamic from 'next/dynamic';
+import { Skeleton } from "@/components/ui/skeleton";
+
+const GlowCard = dynamic(() => import('@/components/ui/glow-card').then(mod => mod.GlowCard), {
+  ssr: false,
+  loading: () => <Skeleton className="h-full w-full rounded-2xl" />
+});
 
 const testimonials = [
     {
