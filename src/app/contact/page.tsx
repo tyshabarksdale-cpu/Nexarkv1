@@ -48,7 +48,7 @@ export default function ContactPage() {
                   <p className="text-muted-foreground mb-4">
                       The fastest way to get started is to book a free discovery call directly on our calendar.
                   </p>
-                  <a href="https://calendly.com/your-link" target="_blank" rel="noopener noreferrer">
+                  <a href="https://calendly.com/your-link" target="_blank" rel="noopener noreferrer" className="mt-8">
                     <ButtonCta label="Book Now" />
                   </a>
                   <div className="mt-8">
