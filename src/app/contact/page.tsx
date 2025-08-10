@@ -57,7 +57,7 @@ export default function ContactPage() {
                       </div>
                       <div className="flex items-center gap-4">
                           <MapPin className="h-6 w-6 text-primary" />
-                          <span>123 Innovation Drive, Tech City, 12345</span>
+                          <span>Prince George's County, Maryland</span>
                       </div>
                   </div>
               </div>
