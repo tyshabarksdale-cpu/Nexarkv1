@@ -149,12 +149,6 @@ export function ParticleTextEffect({ words = DEFAULT_WORDS }: ParticleTextEffect
   const frameCountRef = useRef(0)
   const wordIndexRef = useRef(0)
   const mouseRef = useRef({ x: 0, y: 0, isPressed: false, isRightClick: false })
-  const [hasMounted, setHasMounted] = useState(false)
-
-
-  useEffect(() => {
-    setHasMounted(true)
-  }, []);
 
   const pixelSteps = 6
   const drawAsPoints = true
@@ -324,7 +318,6 @@ export function ParticleTextEffect({ words = DEFAULT_WORDS }: ParticleTextEffect
   }
 
   useEffect(() => {
-    if (!hasMounted) return;
     const canvas = canvasRef.current
     if (!canvas) return
 
@@ -377,15 +370,7 @@ export function ParticleTextEffect({ words = DEFAULT_WORDS }: ParticleTextEffect
         canvas.removeEventListener("contextmenu", handleContextMenu)
       }
     }
-  }, [words, hasMounted])
-
-  if (!hasMounted) {
-    return (
-      <div className="flex flex-col items-center justify-center pt-4 bg-black px-2">
-        <Skeleton className="w-[1000px] h-[500px] max-w-full rounded-lg" />
-      </div>
-    );
-  }
+  }, [words])
 
   return (
     <div className="flex flex-col items-center justify-center pt-4 bg-black px-2">
