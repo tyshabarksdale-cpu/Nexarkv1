@@ -12,111 +12,21 @@ import { cn } from "@/lib/utils";
 import { ButtonCta } from "./ui/button-shiny";
 
 const solutionsData = {
-  lifeCoach: {
-      title: "Life Coach & Influencer",
-      icon: "📣",
-      solutions: [
-          {
-              title: "Automated Client Funnel",
-              description: "Automatically capture and nurture leads to fill your client pipeline."
-          },
-          {
-              title: "'Zero-Admin' Client Management",
-              description: "Automate your scheduling, contracts, and invoicing to save hours every week."
-          },
-          {
-              title: "AI Content Co-Pilot",
-              description: "Turn one core idea into an entire month's worth of social media content."
-          }
-      ]
-  },
-  landscaping: {
-      title: "Landscaping Company",
-      icon: "🌳",
-      solutions: [
-          {
-              title: "AI-Powered Route Optimization",
-              description: "Create smarter routes to cut fuel costs and complete more jobs daily."
-          },
-          {
-              title: "Real-Time Job Costing",
-              description: "Use a simple app to track job costs and know which clients are most profitable."
-          },
-          {
-              title: "AI-Powered Sales Tools",
-              description: "Generate stunning landscape design mockups in minutes to close bigger projects."
-          }
-      ]
-  },
-  localRetail: {
-      title: "Local Retail",
-      icon: "🛍️",
-      solutions: [
-          {
-              title: "AI-Powered Inventory Management",
-              description: "Prevent stockouts of bestsellers and clear out dead stock to free up your cash."
-          },
-          {
-              title: "Automated Local Marketing",
-              description: "Send automatic 'Happy Birthday' or 'We Miss You' offers to create loyal customers."
-          },
-          {
-              title: "Back-Office Automation",
-              description: "Automate bookkeeping and instantly generate content for social media and emails."
-          }
-      ]
-  },
-  yachtServices: {
-      title: "Yacht Services",
-      icon: "🛥️",
-      solutions: [
-          {
-              title: "Smart Charter Management Hub",
-              description: "Use a 24/7 AI chatbot for bookings and automate charter agreements and payments."
-          },
-          {
-              title: "Predictive Maintenance Platform",
-              description: "Schedule service *before* critical failures occur to maximize vessel uptime and safety."
-          },
-          {
-              title: "Unified Mobile Crew Communication",
-              description: "Manage work orders, parts, and client updates from a single mobile app."
-          }
-      ]
-  },
-  consumerBrand: {
-      title: "Small Consumer Brand",
-      icon: "📦",
-      solutions: [
-          {
-              title: "AI-Powered Content Engine",
-              description: "Generate on-brand social media posts and product descriptions in minutes."
-          },
-          {
-              title: "Automated E-commerce Journey",
-              description: "Automatically recover abandoned shopping carts with personalized follow-up emails."
-          },
-          {
-              title: "24/7 AI Customer Service",
-              description: "Deploy a chatbot on your website to instantly answer common customer questions."
-          }
-      ]
-    },
-    lawFirm: {
-        title: "Law Firm",
-        icon: "⚖️",
+    lifeCoach: {
+        title: "Life Coach & Influencer",
+        icon: "📣",
         solutions: [
             {
-                title: "AI-Powered Document Review",
-                description: "Analyze thousands of legal documents for e-discovery in a fraction of the time."
+                title: "Automated Client Funnel",
+                description: "Automatically capture and nurture leads to fill your client pipeline."
             },
             {
-                title: "Intelligent Legal Research",
-                description: "Leverage AI assistants to find relevant case law and legal precedents instantly."
+                title: "'Zero-Admin' Client Management",
+                description: "Automate your scheduling, contracts, and invoicing to save hours every week."
             },
             {
-                title: "Automated Case Management",
-                description: "Streamline client intake, scheduling, and billing to reduce non-billable hours."
+                title: "AI Content Co-Pilot",
+                description: "Turn one core idea into an entire month's worth of social media content."
             }
         ]
     },
@@ -153,6 +63,96 @@ const solutionsData = {
             {
                 title: "Automated Report Generation",
                 description: "Automatically pull data from various sources to compile and distribute weekly or monthly reports."
+            }
+        ]
+    },
+    lawFirm: {
+        title: "Law Firm",
+        icon: "⚖️",
+        solutions: [
+            {
+                title: "AI-Powered Document Review",
+                description: "Analyze thousands of legal documents for e-discovery in a fraction of the time."
+            },
+            {
+                title: "Intelligent Legal Research",
+                description: "Leverage AI assistants to find relevant case law and legal precedents instantly."
+            },
+            {
+                title: "Automated Case Management",
+                description: "Streamline client intake, scheduling, and billing to reduce non-billable hours."
+            }
+        ]
+    },
+    consumerBrand: {
+        title: "Small Consumer Brand",
+        icon: "📦",
+        solutions: [
+            {
+                title: "AI-Powered Content Engine",
+                description: "Generate on-brand social media posts and product descriptions in minutes."
+            },
+            {
+                title: "Automated E-commerce Journey",
+                description: "Automatically recover abandoned shopping carts with personalized follow-up emails."
+            },
+            {
+                title: "24/7 AI Customer Service",
+                description: "Deploy a chatbot on your website to instantly answer common customer questions."
+            }
+        ]
+    },
+    yachtServices: {
+        title: "Yacht Services",
+        icon: "🛥️",
+        solutions: [
+            {
+                title: "Smart Charter Management Hub",
+                description: "Use a 24/7 AI chatbot for bookings and automate charter agreements and payments."
+            },
+            {
+                title: "Predictive Maintenance Platform",
+                description: "Schedule service *before* critical failures occur to maximize vessel uptime and safety."
+            },
+            {
+                title: "Unified Mobile Crew Communication",
+                description: "Manage work orders, parts, and client updates from a single mobile app."
+            }
+        ]
+    },
+    localRetail: {
+        title: "Local Retail",
+        icon: "🛍️",
+        solutions: [
+            {
+                title: "AI-Powered Inventory Management",
+                description: "Prevent stockouts of bestsellers and clear out dead stock to free up your cash."
+            },
+            {
+                title: "Automated Local Marketing",
+                description: "Send automatic 'Happy Birthday' or 'We Miss You' offers to create loyal customers."
+            },
+            {
+                title: "Back-Office Automation",
+                description: "Automate bookkeeping and instantly generate content for social media and emails."
+            }
+        ]
+    },
+    landscaping: {
+        title: "Landscaping Company",
+        icon: "🌳",
+        solutions: [
+            {
+                title: "AI-Powered Route Optimization",
+                description: "Create smarter routes to cut fuel costs and complete more jobs daily."
+            },
+            {
+                title: "Real-Time Job Costing",
+                description: "Use a simple app to track job costs and know which clients are most profitable."
+            },
+            {
+                title: "AI-Powered Sales Tools",
+                description: "Generate stunning landscape design mockups in minutes to close bigger projects."
             }
         ]
     },
