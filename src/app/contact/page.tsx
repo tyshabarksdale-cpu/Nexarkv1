@@ -25,7 +25,7 @@ export default function ContactPage() {
                 <h2 className="text-3xl font-bold font-headline mb-6">Contact Us</h2>
                 <ContactForm />
             </div>
-            <div className="flex flex-col gap-12">
+            <div className="flex flex-col md:flex-col-reverse gap-12">
               <div className="flex-1">
                   <h3 className="text-2xl font-bold font-headline mb-4 text-center md:text-left">Book a Meeting</h3>
                   <p className="text-muted-foreground mb-4 text-center md:text-left">
