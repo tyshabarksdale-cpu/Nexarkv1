@@ -25,7 +25,7 @@ export default function ContactPage() {
                 <ContactForm />
             </div>
             <div className="space-y-8">
-              <div className="pt-8">
+              <div>
                   <h3 className="text-2xl font-bold font-headline mb-4 text-center">Book a Meeting</h3>
                   <p className="text-muted-foreground mb-4 text-center">
                       The fastest way to get started is to book a free discovery call directly on our calendar.
