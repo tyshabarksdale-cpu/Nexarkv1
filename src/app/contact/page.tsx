@@ -44,7 +44,7 @@ export default function ContactPage() {
                     </div>
                   </a>
               </div>
-              <div>
+              <div className="pt-8">
                   <h3 className="text-2xl font-bold font-headline mb-4">Contact Information</h3>
                   <div className="space-y-4 text-muted-foreground">
                       <div className="flex items-center gap-4">
