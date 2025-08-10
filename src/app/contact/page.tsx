@@ -25,23 +25,6 @@ export default function ContactPage() {
                 <ContactForm />
             </div>
             <div className="space-y-8">
-              <div>
-                  <h3 className="text-2xl font-bold font-headline mb-4">Contact Information</h3>
-                  <div className="space-y-4 text-muted-foreground">
-                      <div className="flex items-center gap-4">
-                          <Mail className="h-6 w-6 text-primary" />
-                          <span>sbarksdale@nexark.ai</span>
-                      </div>
-                      <div className="flex items-center gap-4">
-                          <Phone className="h-6 w-6 text-primary" />
-                          <span>+1 (555) 123-4567</span>
-                      </div>
-                      <div className="flex items-center gap-4">
-                          <MapPin className="h-6 w-6 text-primary" />
-                          <span>123 Innovation Drive, Tech City, 12345</span>
-                      </div>
-                  </div>
-              </div>
               <div className="pt-8">
                   <h3 className="text-2xl font-bold font-headline mb-4 text-center">Book a Meeting</h3>
                   <p className="text-muted-foreground mb-4 text-center">
@@ -60,6 +43,23 @@ export default function ContactPage() {
                         <p className="font-headline text-center mt-4 text-lg font-bold">That was easy!</p>
                     </div>
                   </a>
+              </div>
+              <div>
+                  <h3 className="text-2xl font-bold font-headline mb-4">Contact Information</h3>
+                  <div className="space-y-4 text-muted-foreground">
+                      <div className="flex items-center gap-4">
+                          <Mail className="h-6 w-6 text-primary" />
+                          <span>sbarksdale@nexark.ai</span>
+                      </div>
+                      <div className="flex items-center gap-4">
+                          <Phone className="h-6 w-6 text-primary" />
+                          <span>+1 (555) 123-4567</span>
+                      </div>
+                      <div className="flex items-center gap-4">
+                          <MapPin className="h-6 w-6 text-primary" />
+                          <span>123 Innovation Drive, Tech City, 12345</span>
+                      </div>
+                  </div>
               </div>
             </div>
           </div>
