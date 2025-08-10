@@ -1,4 +1,5 @@
 
+'use client';
 
 import {
   Accordion,
@@ -9,6 +10,8 @@ import {
 import { Button } from "@/components/ui/button";
 import Link from "next/link";
 import { ButtonCta } from "@/components/ui/button-shiny";
+import dynamic from "next/dynamic";
+import { Skeleton } from "@/components/ui/skeleton";
 
 const faqs = [
     {
@@ -33,6 +36,32 @@ const faqs = [
     }
 ]
 
+const FaqAccordion = dynamic(() => Promise.resolve(() => (
+    <Accordion type="single" collapsible className="w-full">
+        {faqs.map((faq, index) => (
+            <AccordionItem key={index} value={`item-${index}`}>
+            <AccordionTrigger className="text-left font-semibold text-lg hover:no-underline">{faq.question}</AccordionTrigger>
+            <AccordionContent className="text-muted-foreground text-base">
+                {faq.answer}
+            </AccordionContent>
+            </AccordionItem>
+        ))}
+    </Accordion>
+)), {
+    ssr: false,
+    loading: () => (
+        <div className="space-y-4">
+            {[...Array(5)].map((_, i) => (
+                <div key={i}>
+                    <Skeleton className="h-8 w-full" />
+                    <Skeleton className="h-12 w-full mt-2" />
+                </div>
+            ))}
+        </div>
+    )
+});
+
+
 export default function FAQPage() {
   return (
     <>
@@ -47,16 +76,7 @@ export default function FAQPage() {
 
       <section className="py-10 md:py-14 bg-card">
         <div className="container mx-auto px-4 max-w-3xl">
-          <Accordion type="single" collapsible className="w-full">
-            {faqs.map((faq, index) => (
-              <AccordionItem key={index} value={`item-${index}`}>
-                <AccordionTrigger className="text-left font-semibold text-lg hover:no-underline">{faq.question}</AccordionTrigger>
-                <AccordionContent className="text-muted-foreground text-base">
-                  {faq.answer}
-                </AccordionContent>
-              </AccordionItem>
-            ))}
-          </Accordion>
+          <FaqAccordion />
         </div>
       </section>
 

@@ -64,6 +64,37 @@ const testimonials = [
     },
 ];
 
+const TestimonialsGrid = dynamic(() => Promise.resolve(() => (
+    <div className="grid gap-12 md:gap-8 lg:gap-12 md:grid-cols-2 lg:grid-cols-3">
+        {testimonials.map((testimonial) => (
+             <GlowCard key={testimonial.name} customSize glowColor="purple" className="flex flex-col bg-background transition-shadow duration-300 p-0">
+                <CardContent className="pt-6 flex-grow">
+                    <p className="text-muted-foreground italic">"{testimonial.text}"</p>
+                </CardContent>
+                <CardHeader className="flex-row items-center gap-4 pt-4">
+                    <Avatar>
+                        <AvatarImage src={testimonial.image} alt={testimonial.name} data-ai-hint={testimonial.dataAiHint} />
+                        <AvatarFallback>{testimonial.avatar}</AvatarFallback>
+                    </Avatar>
+                    <div>
+                        <CardTitle className="text-base font-bold">{testimonial.name}</CardTitle>
+                        <p className="text-sm text-muted-foreground">{testimonial.title}</p>
+                    </div>
+                </CardHeader>
+            </GlowCard>
+        ))}
+    </div>
+)), {
+    ssr: false,
+    loading: () => (
+        <div className="grid gap-12 md:gap-8 lg:gap-12 md:grid-cols-2 lg:grid-cols-3">
+            {[...Array(6)].map((_, i) => (
+                <Skeleton key={i} className="h-64 w-full rounded-2xl" />
+            ))}
+        </div>
+    )
+})
+
 export default function TestimonialsPage() {
     return (
         <>
@@ -78,25 +109,7 @@ export default function TestimonialsPage() {
 
             <section className="py-10 bg-card">
                 <div className="container mx-auto px-4">
-                    <div className="grid gap-12 md:gap-8 lg:gap-12 md:grid-cols-2 lg:grid-cols-3">
-                        {testimonials.map((testimonial) => (
-                             <GlowCard key={testimonial.name} customSize glowColor="purple" className="flex flex-col bg-background transition-shadow duration-300 p-0">
-                                <CardContent className="pt-6 flex-grow">
-                                    <p className="text-muted-foreground italic">"{testimonial.text}"</p>
-                                </CardContent>
-                                <CardHeader className="flex-row items-center gap-4 pt-4">
-                                    <Avatar>
-                                        <AvatarImage src={testimonial.image} alt={testimonial.name} data-ai-hint={testimonial.dataAiHint} />
-                                        <AvatarFallback>{testimonial.avatar}</AvatarFallback>
-                                    </Avatar>
-                                    <div>
-                                        <CardTitle className="text-base font-bold">{testimonial.name}</CardTitle>
-                                        <p className="text-sm text-muted-foreground">{testimonial.title}</p>
-                                    </div>
-                                </CardHeader>
-                            </GlowCard>
-                        ))}
-                    </div>
+                    <TestimonialsGrid />
                 </div>
             </section>
 
