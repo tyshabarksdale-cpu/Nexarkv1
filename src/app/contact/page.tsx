@@ -25,19 +25,19 @@ export default function ContactPage() {
                 <h2 className="text-3xl font-bold font-headline mb-6">Contact Us</h2>
                 <ContactForm />
             </div>
-            <div className="flex flex-col md:flex-col-reverse gap-12">
+            <div className="flex flex-col gap-12">
               <div className="flex-1">
-                  <h3 className="text-2xl font-bold font-headline mb-4 text-center">Book a Meeting</h3>
-                  <p className="text-muted-foreground mb-4 text-center">
+                  <h3 className="text-2xl font-bold font-headline mb-4 text-center md:text-left">Book a Meeting</h3>
+                  <p className="text-muted-foreground mb-4 text-center md:text-left">
                       The fastest way to get started is to book a free discovery call directly on our calendar.
                   </p>
-                  <div className="mt-8 flex justify-center">
+                  <div className="mt-8 flex justify-center md:justify-start">
                     <a href="https://calendly.com/your-link" target="_blank" rel="noopener noreferrer" className="w-full max-w-xs">
                         <ButtonCta label="Book Now" className="w-full" />
                     </a>
                   </div>
               </div>
-               <div className="flex-1 md:pt-0 mt-12 md:mt-0">
+               <div className="flex-1 md:pt-16">
                   <h3 className="text-2xl font-bold font-headline mb-4">Contact Information</h3>
                   <div className="space-y-4 text-muted-foreground">
                       <div className="flex items-center gap-4">
