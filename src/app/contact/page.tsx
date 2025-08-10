@@ -24,8 +24,25 @@ export default function ContactPage() {
                 <h2 className="text-3xl font-bold font-headline mb-6">Contact Us</h2>
                 <ContactForm />
             </div>
-            <div className="flex flex-col md:flex-col-reverse gap-12">
-              <div>
+            <div className="flex flex-col-reverse md:flex-col gap-12">
+              <div className="pt-16 md:pt-0">
+                  <h3 className="text-2xl font-bold font-headline mb-4">Contact Information</h3>
+                  <div className="space-y-4 text-muted-foreground">
+                      <div className="flex items-center gap-4">
+                          <Mail className="h-6 w-6 text-primary" />
+                          <span>sbarksdale@nexark.ai</span>
+                      </div>
+                      <div className="flex items-center gap-4">
+                          <Phone className="h-6 w-6 text-primary" />
+                          <span>+1 (555) 123-4567</span>
+                      </div>
+                      <div className="flex items-center gap-4">
+                          <MapPin className="h-6 w-6 text-primary" />
+                          <span>123 Innovation Drive, Tech City, 12345</span>
+                      </div>
+                  </div>
+              </div>
+              <div className="md:pt-0">
                   <h3 className="text-2xl font-bold font-headline mb-4 text-center">Book a Meeting</h3>
                   <p className="text-muted-foreground mb-4 text-center">
                       The fastest way to get started is to book a free discovery call directly on our calendar.
@@ -44,23 +61,6 @@ export default function ContactPage() {
                     </div>
                   </a>
               </div>
-              <div className="pt-16 md:pt-0">
-                  <h3 className="text-2xl font-bold font-headline mb-4">Contact Information</h3>
-                  <div className="space-y-4 text-muted-foreground">
-                      <div className="flex items-center gap-4">
-                          <Mail className="h-6 w-6 text-primary" />
-                          <span>sbarksdale@nexark.ai</span>
-                      </div>
-                      <div className="flex items-center gap-4">
-                          <Phone className="h-6 w-6 text-primary" />
-                          <span>+1 (555) 123-4567</span>
-                      </div>
-                      <div className="flex items-center gap-4">
-                          <MapPin className="h-6 w-6 text-primary" />
-                          <span>123 Innovation Drive, Tech City, 12345</span>
-                      </div>
-                  </div>
-              </div>
             </div>
           </div>
         </div>
@@ -68,3 +68,4 @@ export default function ContactPage() {
     </>
   );
 }
+
