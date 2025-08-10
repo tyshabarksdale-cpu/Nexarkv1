@@ -8,42 +8,12 @@ import { ArrowRight, ClipboardCheck, Lightbulb } from "lucide-react";
 import { ButtonCta } from "@/components/ui/button-shiny";
 import dynamic from "next/dynamic";
 import { Skeleton } from "@/components/ui/skeleton";
+import { SolutionFinder } from "@/components/solution-finder";
 
 const ParticleTextEffect = dynamic(() => import('@/components/ui/particle-text-effect').then(mod => mod.ParticleTextEffect), {
   ssr: false,
   loading: () => <div className="flex flex-col items-center justify-center pt-4 bg-black px-2"><Skeleton className="w-[1000px] h-[500px] max-w-full rounded-lg" /></div>
 });
-
-const SolutionFinder = dynamic(() => import('@/components/solution-finder').then(mod => mod.SolutionFinder), {
-  ssr: false,
-  loading: () => (
-    <section className="bg-background py-20 md:pb-28">
-      <div className="container mx-auto px-4">
-        <div className="text-center mb-12">
-          <h2 className="font-headline text-3xl md:text-4xl font-bold">
-            Solutions for Your Industry
-          </h2>
-          <p className="text-lg text-muted-foreground mt-2 max-w-3xl mx-auto">
-            Select your industry to see how Nexark's practical AI can help you
-            save time, reduce costs, and grow.
-          </p>
-        </div>
-        <div className="flex overflow-x-auto pb-4 mb-12 industry-selector-container">
-          <div className="flex space-x-2 px-4 sm:px-0">
-              <Skeleton className="h-12 w-48 rounded-full" />
-              <Skeleton className="h-12 w-48 rounded-full" />
-              <Skeleton className="h-12 w-48 rounded-full" />
-          </div>
-        </div>
-        <div className="md:col-span-3 text-center bg-card p-12 rounded-lg">
-            <h3 className="font-headline text-2xl font-bold">Select an Industry Above</h3>
-            <p className="text-muted-foreground mt-2">Your tailored AI solutions will be displayed here.</p>
-        </div>
-      </div>
-    </section>
-  )
-});
-
 
 const services = [
   {
