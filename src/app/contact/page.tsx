@@ -26,7 +26,7 @@ export default function ContactPage() {
                 <ContactForm />
             </div>
             <div className="flex flex-col gap-12">
-               <div className="flex-1 order-2 md:order-1 pt-12 md:pt-0">
+              <div className="flex-1 order-2 md:order-1 pt-12 md:pt-0">
                   <h3 className="text-2xl font-bold font-headline mb-4">Contact Information</h3>
                   <div className="space-y-4 text-muted-foreground">
                       <div className="flex items-center gap-4">
