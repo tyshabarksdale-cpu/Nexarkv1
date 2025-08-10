@@ -2,6 +2,7 @@
 import { ContactForm } from "@/components/contact-form";
 import { Mail, Phone, MapPin } from "lucide-react";
 import Image from "next/image";
+import { ButtonCta } from "@/components/ui/button-shiny";
 
 export default function ContactPage() {
   return (
@@ -25,26 +26,18 @@ export default function ContactPage() {
                 <ContactForm />
             </div>
             <div className="flex flex-col md:flex-col-reverse gap-12">
-              <div className="flex-1 md:pt-0">
+              <div className="flex-1">
                   <h3 className="text-2xl font-bold font-headline mb-4 text-center">Book a Meeting</h3>
                   <p className="text-muted-foreground mb-4 text-center">
                       The fastest way to get started is to book a free discovery call directly on our calendar.
                   </p>
-                  <a href="https://calendly.com/your-link" target="_blank" rel="noopener noreferrer">
-                    <div className="mt-8">
-                        <Image
-                          src="https://firebasestorage.googleapis.com/v0/b/nexarkv1.firebasestorage.app/o/Easy%20button.jpg?alt=media&token=b67571d8-5744-4993-9e29-df9dfb0ce9f0"
-                          alt="Easy button"
-                          width={600}
-                          height={400}
-                          data-ai-hint="easy button"
-                          className="mx-auto rounded-lg"
-                        />
-                        <p className="font-headline text-center mt-4 text-lg font-bold">That was easy!</p>
-                    </div>
-                  </a>
+                  <div className="mt-8 flex justify-center">
+                    <a href="https://calendly.com/your-link" target="_blank" rel="noopener noreferrer" className="w-full max-w-xs">
+                        <ButtonCta label="Book Now" className="w-full" />
+                    </a>
+                  </div>
               </div>
-               <div className="flex-1 pt-16">
+               <div className="flex-1 md:pt-0 mt-12 md:mt-0">
                   <h3 className="text-2xl font-bold font-headline mb-4">Contact Information</h3>
                   <div className="space-y-4 text-muted-foreground">
                       <div className="flex items-center gap-4">
