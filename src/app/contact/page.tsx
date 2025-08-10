@@ -37,7 +37,7 @@ export default function ContactPage() {
                     </a>
                   </div>
               </div>
-               <div className="flex-1 md:pt-16">
+               <div className="flex-1 pt-12 md:pt-16">
                   <h3 className="text-2xl font-bold font-headline mb-4">Contact Information</h3>
                   <div className="space-y-4 text-muted-foreground">
                       <div className="flex items-center gap-4">
