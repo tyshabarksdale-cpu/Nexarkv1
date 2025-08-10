@@ -8,12 +8,35 @@ import { ArrowRight, ClipboardCheck, Lightbulb } from "lucide-react";
 import { ButtonCta } from "@/components/ui/button-shiny";
 import dynamic from "next/dynamic";
 import { Skeleton } from "@/components/ui/skeleton";
-import { SolutionFinder } from "@/components/solution-finder";
 
 const ParticleTextEffect = dynamic(() => import('@/components/ui/particle-text-effect').then(mod => mod.ParticleTextEffect), {
   ssr: false,
   loading: () => <div className="flex flex-col items-center justify-center pt-4 bg-black px-2"><Skeleton className="w-[1000px] h-[500px] max-w-full rounded-lg" /></div>
 });
+
+const SolutionFinder = dynamic(() => import('@/components/solution-finder').then(mod => mod.SolutionFinder), {
+  ssr: false,
+  loading: () => (
+    <section className="bg-background pt-20 pb-10 md:pt-28 md:pb-14">
+      <div className="container mx-auto px-4">
+        <div className="text-center mb-12">
+          <Skeleton className="h-10 w-3/4 mx-auto" />
+          <Skeleton className="h-6 w-1/2 mx-auto mt-4" />
+        </div>
+        <div className="flex overflow-x-auto pb-4 mb-12 space-x-2">
+          {[...Array(8)].map((_, i) => (
+            <Skeleton key={i} className="h-12 w-40 rounded-full" />
+          ))}
+        </div>
+        <div className="md:col-span-3 text-center bg-card p-12 rounded-lg">
+          <Skeleton className="h-8 w-1/2 mx-auto" />
+          <Skeleton className="h-4 w-3/4 mx-auto mt-4" />
+        </div>
+      </div>
+    </section>
+  ),
+});
+
 
 const services = [
   {
