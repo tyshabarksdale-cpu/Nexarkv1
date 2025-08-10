@@ -48,19 +48,21 @@ export default function ContactPage() {
                   <p className="text-muted-foreground mb-4">
                       The fastest way to get started is to book a free discovery call directly on our calendar.
                   </p>
-                  <a href="https://calendly.com/your-link" target="_blank" rel="noopener noreferrer" className="mt-8">
+                  <a href="https://calendly.com/your-link" target="_blank" rel="noopener noreferrer" className="mt-8 inline-block">
                     <ButtonCta label="Book Now" />
                   </a>
                   <div className="mt-8">
-                    <Image
-                      src="https://firebasestorage.googleapis.com/v0/b/nexarkv1.firebasestorage.app/o/Easy%20button.jpg?alt=media&token=b67571d8-5744-4993-9e29-df9dfb0ce9f0"
-                      alt="Easy button"
-                      width={600}
-                      height={400}
-                      data-ai-hint="easy button"
-                      className="mx-auto rounded-lg"
-                    />
-                    <p className="font-headline text-center mt-4 text-lg font-bold">That was easy!</p>
+                    <a href="https://calendly.com/your-link" target="_blank" rel="noopener noreferrer">
+                      <Image
+                        src="https://firebasestorage.googleapis.com/v0/b/nexarkv1.firebasestorage.app/o/Easy%20button.jpg?alt=media&token=b67571d8-5744-4993-9e29-df9dfb0ce9f0"
+                        alt="Easy button"
+                        width={600}
+                        height={400}
+                        data-ai-hint="easy button"
+                        className="mx-auto rounded-lg"
+                      />
+                      <p className="font-headline text-center mt-4 text-lg font-bold">That was easy!</p>
+                    </a>
                   </div>
               </div>
             </div>
