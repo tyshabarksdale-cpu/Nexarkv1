@@ -44,7 +44,7 @@ export default function ContactPage() {
               </div>
               <div className="pt-8">
                   <h3 className="text-2xl font-bold font-headline mb-4 text-center">Book a Meeting</h3>
-                  <p className="text-muted-foreground mb-4">
+                  <p className="text-muted-foreground mb-4 text-center">
                       The fastest way to get started is to book a free discovery call directly on our calendar.
                   </p>
                   <a href="https://calendly.com/your-link" target="_blank" rel="noopener noreferrer">
