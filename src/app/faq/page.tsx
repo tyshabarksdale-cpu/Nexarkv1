@@ -12,6 +12,7 @@ import Link from "next/link";
 import { ButtonCta } from "@/components/ui/button-shiny";
 import dynamic from "next/dynamic";
 import { Skeleton } from "@/components/ui/skeleton";
+import Image from "next/image";
 
 const faqs = [
     {
@@ -82,6 +83,16 @@ export default function FAQPage() {
 
       <section className="bg-background pt-10 md:pt-14 pb-20 md:pb-28">
         <div className="container mx-auto px-4 text-center">
+            <div className="flex justify-center mb-12">
+                <Image
+                    src="https://placehold.co/600x400.png"
+                    data-ai-hint="question mark"
+                    alt="Abstract image representing questions"
+                    width={600}
+                    height={400}
+                    className="rounded-lg shadow-xl"
+                />
+            </div>
             <h2 className="font-headline text-3xl md:text-4xl font-bold">Still Have Questions?</h2>
             <p className="text-lg text-muted-foreground mt-4 max-w-2xl mx-auto">
               Our team is ready to help you on your AI journey. Get in touch with us for a personalized discussion.
