@@ -84,14 +84,16 @@ export default function FAQPage() {
       <section className="bg-background pt-10 md:pt-14 pb-20 md:pb-28">
         <div className="container mx-auto px-4 text-center">
             <div className="flex justify-center mb-12">
-                <Image
-                    src="https://firebasestorage.googleapis.com/v0/b/nexarkv1.firebasestorage.app/o/Easy%20button.jpg?alt=media&token=b67571d8-5744-4993-9e29-df9dfb0ce9f0"
-                    data-ai-hint="easy button"
-                    alt="Abstract image representing questions"
-                    width={600}
-                    height={400}
-                    className="rounded-lg shadow-xl"
-                />
+                <a href="https://calendly.com/your-link" target="_blank" rel="noopener noreferrer">
+                    <Image
+                        src="https://firebasestorage.googleapis.com/v0/b/nexarkv1.firebasestorage.app/o/Easy%20button.jpg?alt=media&token=b67571d8-5744-4993-9e29-df9dfb0ce9f0"
+                        data-ai-hint="easy button"
+                        alt="Abstract image representing questions"
+                        width={600}
+                        height={400}
+                        className="rounded-lg shadow-xl"
+                    />
+                </a>
             </div>
             <h2 className="font-headline text-3xl md:text-4xl font-bold">Still Have Questions?</h2>
             <p className="text-lg text-muted-foreground mt-4 max-w-2xl mx-auto">
