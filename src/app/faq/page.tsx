@@ -85,8 +85,8 @@ export default function FAQPage() {
         <div className="container mx-auto px-4 text-center">
             <div className="flex justify-center mb-12">
                 <Image
-                    src="https://placehold.co/600x400.png"
-                    data-ai-hint="question mark"
+                    src="https://firebasestorage.googleapis.com/v0/b/nexarkv1.firebasestorage.app/o/Easy%20button.jpg?alt=media&token=b67571d8-5744-4993-9e29-df9dfb0ce9f0"
+                    data-ai-hint="easy button"
                     alt="Abstract image representing questions"
                     width={600}
                     height={400}
