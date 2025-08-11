@@ -26,18 +26,7 @@ export default function ContactPage() {
                 <ContactForm />
             </div>
             <div className="flex flex-col gap-12">
-              <div className="order-1 md:order-2">
-                  <h3 className="text-2xl font-bold font-headline mb-4 text-center md:text-left">Book a Meeting</h3>
-                  <p className="text-muted-foreground mb-4 text-center md:text-left">
-                      The fastest way to get started is to book a free discovery call directly on our calendar.
-                  </p>
-                  <div className="mt-8 flex justify-center md:justify-start">
-                    <a href="https://calendly.com/your-link" target="_blank" rel="noopener noreferrer" className="w-full max-w-xs">
-                        <ButtonCta label="Book Now" className="w-full" />
-                    </a>
-                  </div>
-              </div>
-              <div className="order-2 md:order-1 pt-12 md:pt-0">
+              <div className="order-2 md:order-1">
                   <h3 className="text-2xl font-bold font-headline mb-4">Contact Information</h3>
                   <div className="space-y-4 text-muted-foreground">
                       <div className="flex items-center gap-4">
@@ -52,6 +41,17 @@ export default function ContactPage() {
                           <MapPin className="h-6 w-6 text-primary" />
                           <span>Prince George's County, Maryland</span>
                       </div>
+                  </div>
+              </div>
+              <div className="order-1 md:order-2">
+                  <h3 className="text-2xl font-bold font-headline mb-4 text-center md:text-left">Book a Meeting</h3>
+                  <p className="text-muted-foreground mb-4 text-center md:text-left">
+                      The fastest way to get started is to book a free discovery call directly on our calendar.
+                  </p>
+                  <div className="mt-8 flex justify-center md:justify-start">
+                    <a href="https://calendly.com/your-link" target="_blank" rel="noopener noreferrer" className="w-full max-w-xs">
+                        <ButtonCta label="Book Now" className="w-full" />
+                    </a>
                   </div>
               </div>
             </div>
