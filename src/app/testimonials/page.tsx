@@ -1,17 +1,9 @@
 
-'use client';
-
 import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar";
 import { ButtonCta } from "@/components/ui/button-shiny";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
+import { GlowCard } from "@/components/ui/glow-card";
 import Link from "next/link";
-import dynamic from 'next/dynamic';
-import { Skeleton } from "@/components/ui/skeleton";
-
-const GlowCard = dynamic(() => import('@/components/ui/glow-card').then(mod => mod.GlowCard), {
-  ssr: false,
-  loading: () => <Skeleton className="h-full w-full rounded-2xl" />
-});
 
 const testimonials = [
     {
@@ -64,7 +56,7 @@ const testimonials = [
     },
 ];
 
-const TestimonialsGrid = dynamic(() => Promise.resolve(() => (
+const TestimonialsGrid = () => (
     <div className="grid gap-12 md:gap-8 lg:gap-12 md:grid-cols-2 lg:grid-cols-3">
         {testimonials.map((testimonial) => (
              <GlowCard key={testimonial.name} customSize glowColor="purple" className="flex flex-col bg-background transition-shadow duration-300 p-0">
@@ -84,16 +76,8 @@ const TestimonialsGrid = dynamic(() => Promise.resolve(() => (
             </GlowCard>
         ))}
     </div>
-)), {
-    ssr: false,
-    loading: () => (
-        <div className="grid gap-12 md:gap-8 lg:gap-12 md:grid-cols-2 lg:grid-cols-3">
-            {[...Array(6)].map((_, i) => (
-                <Skeleton key={i} className="h-64 w-full rounded-2xl" />
-            ))}
-        </div>
-    )
-})
+);
+
 
 export default function TestimonialsPage() {
     return (

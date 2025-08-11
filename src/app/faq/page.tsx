@@ -1,18 +1,12 @@
 
-'use client';
-
 import {
   Accordion,
   AccordionContent,
   AccordionItem,
   AccordionTrigger,
 } from "@/components/ui/accordion"
-import { Button } from "@/components/ui/button";
-import Link from "next/link";
-import { ButtonCta } from "@/components/ui/button-shiny";
-import dynamic from "next/dynamic";
-import { Skeleton } from "@/components/ui/skeleton";
 import Image from "next/image";
+import Link from "next/link";
 
 const faqs = [
     {
@@ -37,7 +31,7 @@ const faqs = [
     }
 ]
 
-const FaqAccordion = dynamic(() => Promise.resolve(() => (
+const FaqAccordion = () => (
     <Accordion type="single" collapsible className="w-full">
         {faqs.map((faq, index) => (
             <AccordionItem key={index} value={`item-${index}`}>
@@ -48,19 +42,7 @@ const FaqAccordion = dynamic(() => Promise.resolve(() => (
             </AccordionItem>
         ))}
     </Accordion>
-)), {
-    ssr: false,
-    loading: () => (
-        <div className="space-y-4">
-            {[...Array(5)].map((_, i) => (
-                <div key={i}>
-                    <Skeleton className="h-8 w-full" />
-                    <Skeleton className="h-12 w-full mt-2" />
-                </div>
-            ))}
-        </div>
-    )
-});
+);
 
 
 export default function FAQPage() {
@@ -84,21 +66,19 @@ export default function FAQPage() {
       <section className="bg-background pt-10 md:pt-14 pb-20 md:pb-28">
         <div className="container mx-auto px-4 text-center">
             <h2 className="font-headline text-3xl md:text-4xl font-bold">Still Have Questions?</h2>
-            <p className="text-lg text-muted-foreground mt-4 max-w-2xl mx-auto mb-12">
+            <p className="text-lg text-muted-foreground mt-4 max-w-2xl mx-auto mb-8">
               Our team is ready to help you on your AI journey. Get in touch with us for a personalized discussion.
             </p>
-            <div className="flex justify-center">
-                <a href="https://calendly.com/your-link" target="_blank" rel="noopener noreferrer">
-                    <Image
-                        src="https://firebasestorage.googleapis.com/v0/b/nexarkv1.firebasestorage.app/o/Easy%20button.jpg?alt=media&token=b67571d8-5744-4993-9e29-df9dfb0ce9f0"
-                        data-ai-hint="easy button"
-                        alt="Abstract image representing questions"
-                        width={600}
-                        height={400}
-                        className="rounded-lg shadow-xl"
-                    />
-                </a>
-            </div>
+            <Link href="https://calendly.com/your-link" target="_blank" rel="noopener noreferrer">
+                <Image
+                    src="https://firebasestorage.googleapis.com/v0/b/nexarkv1.firebasestorage.app/o/Easy%20button.jpg?alt=media&token=b67571d8-5744-4993-9e29-df9dfb0ce9f0"
+                    data-ai-hint="easy button"
+                    alt="Abstract image representing questions"
+                    width={600}
+                    height={400}
+                    className="rounded-lg shadow-xl inline-block"
+                />
+            </Link>
           </div>
       </section>
     </>

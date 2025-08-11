@@ -1,4 +1,5 @@
 
+
 "use client";
 
 import * as React from "react";
@@ -162,11 +163,9 @@ type IndustryKey = keyof typeof solutionsData;
 
 export function SolutionFinder() {
   const [selectedIndustry, setSelectedIndustry] =
-    React.useState<IndustryKey | null>(null);
+    React.useState<IndustryKey>("lifeCoach");
 
-  const solutions = selectedIndustry
-    ? solutionsData[selectedIndustry].solutions
-    : [];
+  const solutions = solutionsData[selectedIndustry].solutions;
 
   return (
     <section className="bg-background pt-20 pb-10 md:pt-28 md:pb-14">
@@ -206,23 +205,17 @@ export function SolutionFinder() {
         </div>
 
         <div className="grid md:grid-cols-3 gap-8">
-            {selectedIndustry ? (
-                solutions.map((solution, index) => (
-                    <Card key={index} className="bg-card flex flex-col">
-                        <CardHeader>
-                            <CardTitle className="font-headline text-xl">{solution.title}</CardTitle>
-                        </CardHeader>
-                        <CardContent className="flex-grow">
-                            <p className="text-muted-foreground">{solution.description}</p>
-                        </CardContent>
-                    </Card>
-                ))
-            ) : (
-                <div className="md:col-span-3 text-center bg-card p-12 rounded-lg">
-                    <h3 className="font-headline text-2xl font-bold">Select an Industry Above</h3>
-                    <p className="text-muted-foreground mt-2">Your tailored AI solutions will be displayed here.</p>
-                </div>
-            )}
+            {solutions.map((solution, index) => (
+                <Card key={index} className="bg-card flex flex-col">
+                    <CardHeader>
+                        <CardTitle className="font-headline text-xl">{solution.title}</CardTitle>
+                    </CardHeader>
+                    <CardContent className="flex-grow">
+                        <p className="text-muted-foreground">{solution.description}</p>
+                    </CardContent>
+                </Card>
+            ))
+        }
         </div>
         <div className="mt-16 text-center">
           <a href="https://calendly.com/your-link" target="_blank" rel="noopener noreferrer">
