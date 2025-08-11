@@ -67,7 +67,7 @@ export default function FAQPage() {
         <div className="container mx-auto px-4 text-center">
             <h2 className="font-headline text-3xl md:text-4xl font-bold">Still Have Questions?</h2>
             <p className="text-lg text-muted-foreground mt-4 max-w-2xl mx-auto mb-8">
-              Our team is ready to help you on your AI journey. Get in touch with us for a personalized discussion.
+              Our team is ready to help you get started, just press the easy button
             </p>
             <Link href="https://calendly.com/your-link" target="_blank" rel="noopener noreferrer">
                 <Image
