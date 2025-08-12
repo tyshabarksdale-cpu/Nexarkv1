@@ -40,7 +40,8 @@ const nextConfig: NextConfig = {
     return config;
   },
   watchOptions: {
-    ignored: "**/node_modules/**",
+    poll: 1000,
+    ignored: ["**/.next/**", "**/node_modules/**"],
   },
 };
 
