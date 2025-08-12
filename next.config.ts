@@ -25,6 +25,23 @@ const nextConfig: NextConfig = {
       },
     ],
   },
+  webpack: (config, { isServer }) => {
+    // Add a rule to handle .node files
+    config.module.rules.push({
+      test: /\.node$/,
+      use: 'raw-loader',
+    });
+
+    if (!isServer) {
+        config.externals.push('canvas');
+    }
+
+    // Return the modified config
+    return config;
+  },
+  watchOptions: {
+    ignored: "**/node_modules/**",
+  },
 };
 
 export default nextConfig;
