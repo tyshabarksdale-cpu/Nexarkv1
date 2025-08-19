@@ -36,12 +36,14 @@ const nextConfig: NextConfig = {
         config.externals.push('canvas');
     }
 
+    // Add watchOptions to webpack config
+    config.watchOptions = {
+      poll: 1000,
+      ignored: ['**/.next/**', '**/node_modules/**'],
+    };
+
     // Return the modified config
     return config;
-  },
-  watchOptions: {
-    poll: 1000,
-    ignored: ["**/.next/**", "**/node_modules/**"],
   },
 };
 
