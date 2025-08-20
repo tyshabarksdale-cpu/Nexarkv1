@@ -10,7 +10,7 @@ const blogPosts = [
     slug: 'ai-in-2025',
     title: 'The Top 5 AI Trends to Watch in 2025',
     excerpt: 'Artificial intelligence is evolving at an unprecedented pace. From generative AI to advancements in machine learning, here are the top trends that will shape industries this year.',
-    image: 'https://firebasestorage.googleapis.com/v0/b/nexarkv1.firebasestorage.app/o/Ai%20Trends.jpg?alt=media&token=884b9fca-126f-4ce7-b51e-835caee862e6',
+    image: 'https://firebasestorage.googleapis.com/v0/b/nexarkv1.firebasestorage.app/o/ai%20trends.jpg?alt=media&token=21719497-e572-44f9-ad7e-5e558119d811',
     dataAiHint: 'abstract technology',
     date: 'July 26, 2025'
   },
