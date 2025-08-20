@@ -25,6 +25,13 @@ const nextConfig: NextConfig = {
       },
     ],
   },
+  experimental: {
+    // This is necessary to allow the development server to accept requests from the
+    // Firebase Studio environment.
+    allowedDevOrigins: [
+        'https://*.cloudworkstations.dev',
+    ],
+  },
   webpack: (config, { isServer }) => {
     // Add a rule to handle .node files
     config.module.rules.push({
@@ -36,10 +43,10 @@ const nextConfig: NextConfig = {
         config.externals.push('canvas');
     }
 
-    // Add watchOptions to webpack config
+    // Add watchOptions to webpack config to prevent server restart loops
     config.watchOptions = {
       poll: 1000,
-      ignored: ['**/.next/**', '**/node_modules/**'],
+      ignored: ['**/node_modules/**', '**/.next/**'],
     };
 
     // Return the modified config
