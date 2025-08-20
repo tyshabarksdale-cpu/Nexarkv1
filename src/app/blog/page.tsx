@@ -26,7 +26,7 @@ const blogPosts = [
     slug: 'ai-for-smbs',
     title: 'How Small Businesses Can Leverage AI for Growth',
     excerpt: 'You don\'t need to be a tech giant to benefit from AI. Discover practical ways small and medium-sized businesses can use artificial intelligence to boost their bottom line.',
-    image: 'https://firebasestorage.googleapis.com/v0/b/nexarkv1.firebasestorage.app/o/Grow%20Business%20with%20Ai.jpg?alt=media&token=419c90c1-db75-411b-9970-5b31e30e8b2f',
+    image: 'https://firebasestorage.googleapis.com/v0/b/nexarkv1.firebasestorage.app/o/business%20growth.jpg?alt=media&token=3e055db3-2e31-4e49-bcb3-092b1647b926',
     dataAiHint: 'small business growth',
     date: 'July 18, 2025'
   }

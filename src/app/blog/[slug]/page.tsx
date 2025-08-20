@@ -46,7 +46,7 @@ const blogPosts: { [key: string]: any } = {
   'ai-for-smbs': {
     title: 'How Small Businesses Can Leverage AI for Growth',
     date: 'July 18, 2025',
-    image: 'https://firebasestorage.googleapis.com/v0/b/nexarkv1.firebasestorage.app/o/Grow%20Business%20with%20Ai.jpg?alt=media&token=419c90c1-db75-411b-9970-5b31e30e8b2f',
+    image: 'https://firebasestorage.googleapis.com/v0/b/nexarkv1.firebasestorage.app/o/business%20growth.jpg?alt=media&token=3e055db3-2e31-4e49-bcb3-092b1647b926',
     dataAiHint: 'small business growth',
     content: `
         <p>Artificial Intelligence isn't just for tech behemoths with billion-dollar budgets. Today, AI tools and platforms are more accessible than ever, offering small and medium-sized businesses (SMBs) powerful capabilities to enhance operations, improve customer engagement, and drive growth.</p>
