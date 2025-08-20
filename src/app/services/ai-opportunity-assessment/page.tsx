@@ -57,8 +57,8 @@ export default function AIOpportunityAssessmentPage() {
           </div>
           <div>
             <Image
-              src="https://firebasestorage.googleapis.com/v0/b/nexarkv1.firebasestorage.app/o/ai%20opportunity%20assessment.jpg?alt=media&token=7553b0f5-6e51-4360-9086-fe8a9b2bb696"
-              data-ai-hint="data analysis"
+              src="https://firebasestorage.googleapis.com/v0/b/nexarkv1.firebasestorage.app/o/ai%20workflow.jpg?alt=media&token=fd59c1a5-4b93-4515-8c6e-0eefe9182fc6"
+              data-ai-hint="AI workflow"
               alt="Team collaborating on a project"
               width={600}
               height={450}
