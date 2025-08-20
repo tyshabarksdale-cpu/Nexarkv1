@@ -40,7 +40,7 @@ export default function AboutPage() {
         <div className="container mx-auto px-4 flex flex-col items-center text-center">
             <div className="mb-12">
                 <Image 
-                    src="https://firebasestorage.googleapis.com/v0/b/nexarkv1.firebasestorage.app/o/Two%20people%20shaking%20hands.jpg?alt=media&token=535ab0ef-a700-4430-90e0-ad6ac925436b"
+                    src="https://firebasestorage.googleapis.com/v0/b/nexarkv1.firebasestorage.app/o/Shaking%20hands.jpg?alt=media&token=0a1a46c5-f2d9-4115-9635-2800073fbc13"
                     data-ai-hint="team collaboration"
                     alt="Nexark team collaborating"
                     width={600}
