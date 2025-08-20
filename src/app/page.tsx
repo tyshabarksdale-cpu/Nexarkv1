@@ -1,19 +1,11 @@
 
-'use client';
-
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import Link from "next/link";
 import { ArrowRight, ClipboardCheck, Lightbulb } from "lucide-react";
 import { ButtonCta } from "@/components/ui/button-shiny";
-import dynamic from "next/dynamic";
-import { Skeleton } from "@/components/ui/skeleton";
 import { SolutionFinder } from "@/components/solution-finder";
-
-const ParticleTextEffect = dynamic(() => import('@/components/ui/particle-text-effect').then(mod => mod.ParticleTextEffect), {
-  ssr: false,
-  loading: () => <div className="flex flex-col items-center justify-center pt-4 bg-black px-2"><Skeleton className="w-[1000px] h-[500px] max-w-full rounded-lg" /></div>
-});
+import { ParticleTextLoader } from "@/components/particle-text-loader";
 
 const services = [
   {
@@ -34,7 +26,7 @@ export default function Home() {
   return (
     <div className="flex flex-col min-h-screen">
       <main className="flex-grow">
-        <ParticleTextEffect />
+        <ParticleTextLoader />
 
         <SolutionFinder />
 
